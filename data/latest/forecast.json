@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T13:18:40.521Z",
- "seed": 1795958320,
+ "generated_at": "2026-11-29T19:27:02.898Z",
+ "seed": 1795980422,
  "target": {
   "year": 2026,
   "month": 11
@@ -49,7 +49,7 @@
     "month": 11
    },
    "checkAt": "2026-11-30T17:00:00.000Z",
-   "hoursLeft": 27.688744166666666,
+   "hoursLeft": 21.549195,
    "publishDate": "2026-11-22",
    "leaderboard": [
     {
@@ -220,23 +220,10 @@
    ],
    "sim": {
     "companies": {
-     "Google": 0.999,
-     "Baidu": 0.0003,
-     "Anthropic": 0.0003,
-     "Moonshot": 0.0001,
-     "Amazon": 0.0001,
-     "Xiaomi": 0.0001,
-     "ByteDance": 0.0001
+     "Google": 1
     },
     "models": {
-     "Gemini 4 Carbon (High)": 0.9981,
-     "Google · model ใหม่": 0.0009,
-     "Baidu · model ใหม่": 0.0003,
-     "Anthropic · model ใหม่": 0.0003,
-     "Moonshot · model ใหม่": 0.0001,
-     "Amazon · model ใหม่": 0.0001,
-     "Xiaomi · model ใหม่": 0.0001,
-     "ByteDance · model ใหม่": 0.0001
+     "Gemini 4 Carbon (High)": 1
     },
     "n": 10000
    },
@@ -447,9 +434,9 @@
      "stepfun": "StepFun",
      "microsoft": "Microsoft"
     },
-    "hDays": 1.153697673611111,
+    "hDays": 0.897883125,
     "n": 10000,
-    "seed": 1795958320,
+    "seed": 1795980422,
     "params": {
      "k": 0.5,
      "sigmaFloor": 0,
@@ -621,10 +608,10 @@
     "lagDays": 1
    },
    "reasons": [
-    "จำลอง 10000 รอบ: Google ได้อันดับ 1 100% · เหลือ 1.2 วันถึงเวลาตัดสิน",
+    "จำลอง 10000 รอบ: Google ได้อันดับ 1 100% · เหลือ 0.9 วันถึงเวลาตัดสิน",
     "Gemini 4 Carbon (High) (Google) นำ Claude Opus 5.5 (High) (Anthropic) อยู่ 24.8 แต้ม — ห่างเกินช่วง CI (±15.2)",
     "ช่วง 14 วันล่าสุด ระยะห่างแทบไม่เปลี่ยน",
-    "โอกาสที่ model ใหม่ (ยังไม่อยู่บน leaderboard) ขึ้นมาเป็นอันดับ 1 รวม 0% — มากสุดคือ Google 0%",
+    "โอกาสที่ model ใหม่จะขึ้นมาแซงก่อนตัดสินต่ำมากในรอบนี้",
     "สถิติปีที่ผ่านมา: model ใหม่ที่ติด top 10 ต่อเดือน — Anthropic ~1.2 · Google ~1.1 · Meta ~0.4"
    ],
    "chart": {
@@ -699,7 +686,7 @@
     {
      "id": "freshness",
      "level": "danger",
-     "text": "leaderboard อัปเดตล่าสุด 2026-11-22 (7.6 วันก่อน)"
+     "text": "leaderboard อัปเดตล่าสุด 2026-11-22 (7.8 วันก่อน)"
     },
     {
      "id": "close-race",
@@ -746,7 +733,7 @@
     "month": 11
    },
    "checkAt": "2026-11-30T17:00:00.000Z",
-   "hoursLeft": 27.688744166666666,
+   "hoursLeft": 21.549195,
    "publishDate": "2026-11-22",
    "leaderboard": [
     {
@@ -917,27 +904,10 @@
    ],
    "sim": {
     "companies": {
-     "Google": 0.9979,
-     "Anthropic": 0.0006,
-     "OpenAI": 0.0004,
-     "Alibaba": 0.0004,
-     "Baidu": 0.0003,
-     "Moonshot": 0.0001,
-     "SpaceXAI": 0.0001,
-     "Z.ai": 0.0001,
-     "Meta": 0.0001
+     "Google": 1
     },
     "models": {
-     "Gemini 4 Carbon (High)": 0.9976,
-     "Anthropic · model ใหม่": 0.0006,
-     "OpenAI · model ใหม่": 0.0004,
-     "Alibaba · model ใหม่": 0.0004,
-     "Baidu · model ใหม่": 0.0003,
-     "Google · model ใหม่": 0.0003,
-     "Moonshot · model ใหม่": 0.0001,
-     "SpaceXAI · model ใหม่": 0.0001,
-     "Z.ai · model ใหม่": 0.0001,
-     "Meta · model ใหม่": 0.0001
+     "Gemini 4 Carbon (High)": 1
     },
     "n": 10000
    },
@@ -1372,9 +1342,9 @@
      "stepfun": "StepFun",
      "microsoft": "Microsoft"
     },
-    "hDays": 1.153697673611111,
+    "hDays": 0.897883125,
     "n": 10000,
-    "seed": 1795958320,
+    "seed": 1795980422,
     "params": {
      "k": 0.5,
      "sigmaFloor": 0,
@@ -1491,10 +1461,10 @@
     "lagDays": 1
    },
    "reasons": [
-    "จำลอง 10000 รอบ: Google ได้อันดับ 1 100% · เหลือ 1.2 วันถึงเวลาตัดสิน",
+    "จำลอง 10000 รอบ: Google ได้อันดับ 1 100% · เหลือ 0.9 วันถึงเวลาตัดสิน",
     "Gemini 4 Carbon (High) (Google) นำ Muse Wonder (Max) (Meta) อยู่ 14.6 แต้ม — ช่วง CI ยังซ้อนกัน (±15.3) จึงสลับกันได้",
     "ช่วง 14 วันล่าสุด ระยะห่างแทบไม่เปลี่ยน",
-    "โอกาสที่ model ใหม่ (ยังไม่อยู่บน leaderboard) ขึ้นมาเป็นอันดับ 1 รวม 0% — มากสุดคือ Anthropic 0%",
+    "โอกาสที่ model ใหม่จะขึ้นมาแซงก่อนตัดสินต่ำมากในรอบนี้",
     "สถิติปีที่ผ่านมา: model ใหม่ที่ติด top 10 ต่อเดือน — Anthropic ~1.4 · Google ~0.8 · Meta ~0.4"
    ],
    "chart": {
@@ -1569,7 +1539,7 @@
     {
      "id": "freshness",
      "level": "danger",
-     "text": "leaderboard อัปเดตล่าสุด 2026-11-22 (7.6 วันก่อน)"
+     "text": "leaderboard อัปเดตล่าสุด 2026-11-22 (7.8 วันก่อน)"
     },
     {
      "id": "close-race",

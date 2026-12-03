@@ -3,6 +3,6 @@
   "sigmaFloor": 0,
   "newModelScale": 0.25,
   "driftShrink": 0.5,
-  "fittedAt": "2026-11-02T10:35:33.046Z",
+  "fittedAt": "2026-12-03T01:34:32.231Z",
   "note": "grid search on first half of 24 months, both markets"
 }

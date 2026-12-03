@@ -1,101 +1,19 @@
 {
- "generated_at": "2026-11-02T10:35:33.046Z",
+ "generated_at": "2026-12-03T01:34:32.231Z",
  "months": 24,
  "markets": {
   "off": {
    "fit": {
-    "k": 0.75,
+    "k": 0.5,
     "sigmaFloor": 0,
     "newModelScale": 0.5,
-    "trainBrier": 0.2201744166666665,
-    "testBrier": 0.16869579166666668,
-    "testBrierDefault": 0.20405562500000005,
+    "trainBrier": 0.22023754166666662,
+    "testBrier": 0.16972116666666662,
+    "testBrierDefault": 0.20589500000000005,
     "trainMonths": 12,
     "testMonths": 12
    },
    "rows": [
-    {
-     "month": "2024-11",
-     "h": 15,
-     "asOf": "2024-11-13",
-     "actual": "OpenAI",
-     "leader": "OpenAI",
-     "probs": {
-      "OpenAI": 0.7485,
-      "Google": 0.0915,
-      "Anthropic": 0.031,
-      "SpaceXAI": 0.0265,
-      "Mistral": 0.0235,
-      "NexusFlow": 0.023,
-      "Meta": 0.02,
-      "Z.ai": 0.016,
-      "01 AI": 0.011,
-      "Alibaba": 0.0065,
-      "Nvidia": 0.0025
-     },
-     "brier": 0.07519449999999997,
-     "logLoss": 0.2896840751224539,
-     "leaderBrier": 0
-    },
-    {
-     "month": "2024-11",
-     "h": 7,
-     "asOf": "2024-11-22",
-     "actual": "OpenAI",
-     "leader": "OpenAI",
-     "probs": {
-      "OpenAI": 0.8965,
-      "Google": 0.0355,
-      "SpaceXAI": 0.014,
-      "Mistral": 0.0125,
-      "Anthropic": 0.0095,
-      "Meta": 0.009,
-      "Z.ai": 0.008,
-      "NexusFlow": 0.0065,
-      "01 AI": 0.005,
-      "Nvidia": 0.003,
-      "Alibaba": 0.0005
-     },
-     "brier": 0.012636500000000009,
-     "logLoss": 0.10925698593694952,
-     "leaderBrier": 0
-    },
-    {
-     "month": "2024-11",
-     "h": 3,
-     "asOf": "2024-11-22",
-     "actual": "OpenAI",
-     "leader": "OpenAI",
-     "probs": {
-      "OpenAI": 0.968,
-      "Google": 0.012,
-      "SpaceXAI": 0.005,
-      "Mistral": 0.004,
-      "Z.ai": 0.0025,
-      "Meta": 0.0025,
-      "Anthropic": 0.002,
-      "Alibaba": 0.0015,
-      "Nvidia": 0.001,
-      "01 AI": 0.001,
-      "NexusFlow": 0.0005
-     },
-     "brier": 0.001230000000000002,
-     "logLoss": 0.03252319170556006,
-     "leaderBrier": 0
-    },
-    {
-     "month": "2024-11",
-     "h": 1,
-     "asOf": "2024-11-22",
-     "actual": "OpenAI",
-     "leader": "OpenAI",
-     "probs": {
-      "OpenAI": 1
-     },
-     "brier": 0,
-     "logLoss": 0,
-     "leaderBrier": 0
-    },
     {
      "month": "2024-12",
      "h": 15,
@@ -103,8 +21,8 @@
      "actual": "OpenAI",
      "leader": "OpenAI",
      "probs": {
-      "OpenAI": 0.8075,
-      "Google": 0.071,
+      "OpenAI": 0.8065,
+      "Google": 0.072,
       "Mistral": 0.024,
       "Anthropic": 0.0175,
       "SpaceXAI": 0.0155,
@@ -115,8 +33,8 @@
       "Alibaba": 0.006,
       "Nvidia": 0.006
      },
-     "brier": 0.043995000000000006,
-     "logLoss": 0.21381222388532545,
+     "brier": 0.044524000000000015,
+     "logLoss": 0.21505138141687352,
      "leaderBrier": 0
     },
     {
@@ -126,11 +44,11 @@
      "actual": "OpenAI",
      "leader": "OpenAI",
      "probs": {
-      "OpenAI": 0.9025,
+      "OpenAI": 0.903,
       "Google": 0.0205,
       "Mistral": 0.0145,
       "SpaceXAI": 0.0115,
-      "Anthropic": 0.011,
+      "Anthropic": 0.0105,
       "Alibaba": 0.0075,
       "NexusFlow": 0.0075,
       "DeepSeek": 0.0065,
@@ -139,8 +57,8 @@
       "01 AI": 0.003,
       "Nvidia": 0.003
      },
-     "brier": 0.01064100000000001,
-     "logLoss": 0.1025865887751011,
+     "brier": 0.010532999999999999,
+     "logLoss": 0.10203272556515161,
      "leaderBrier": 0
     },
     {
@@ -150,8 +68,8 @@
      "actual": "OpenAI",
      "leader": "OpenAI",
      "probs": {
-      "OpenAI": 0.97,
-      "Google": 0.0125,
+      "OpenAI": 0.9695,
+      "Google": 0.013,
       "SpaceXAI": 0.005,
       "Anthropic": 0.003,
       "NexusFlow": 0.002,
@@ -162,8 +80,8 @@
       "Meta": 0.001,
       "Z.ai": 0.001
      },
-     "brier": 0.0011045000000000015,
-     "logLoss": 0.030459207484708574,
+     "brier": 0.0011474999999999981,
+     "logLoss": 0.030974804299430527,
      "leaderBrier": 0
     },
     {
@@ -186,7 +104,7 @@
      "actual": "DeepSeek",
      "leader": "OpenAI",
      "probs": {
-      "OpenAI": 0.8445,
+      "OpenAI": 0.844,
       "Google": 0.0415,
       "DeepSeek": 0.0275,
       "Mistral": 0.024,
@@ -194,13 +112,13 @@
       "SpaceXAI": 0.0085,
       "Alibaba": 0.0085,
       "Anthropic": 0.008,
+      "NexusFlow": 0.008,
       "Meta": 0.0075,
-      "NexusFlow": 0.0075,
       "Z.ai": 0.007,
       "01 AI": 0.005,
       "Nvidia": 0.002
      },
-     "brier": 1.6617060000000003,
+     "brier": 1.6608695000000002,
      "logLoss": 3.5935692743096115,
      "leaderBrier": 2
     },
@@ -211,8 +129,8 @@
      "actual": "DeepSeek",
      "leader": "OpenAI",
      "probs": {
-      "OpenAI": 0.9295,
-      "Google": 0.024,
+      "OpenAI": 0.93,
+      "Google": 0.0235,
       "DeepSeek": 0.0165,
       "Mistral": 0.008,
       "Alibaba": 0.0045,
@@ -224,7 +142,7 @@
       "NexusFlow": 0.0015,
       "Nvidia": 0.0015
      },
-     "brier": 1.831953,
+     "brier": 1.8328590000000002,
      "logLoss": 4.104394898075602,
      "leaderBrier": 2
     },
@@ -235,8 +153,8 @@
      "actual": "DeepSeek",
      "leader": "DeepSeek",
      "probs": {
-      "DeepSeek": 0.961,
-      "OpenAI": 0.029,
+      "DeepSeek": 0.9625,
+      "OpenAI": 0.0275,
       "Google": 0.0025,
       "Mistral": 0.002,
       "Anthropic": 0.002,
@@ -245,8 +163,8 @@
       "StepFun": 0.0005,
       "Z.ai": 0.0005
      },
-     "brier": 0.0023800000000000028,
-     "logLoss": 0.0397808700118446,
+     "brier": 0.002180499999999999,
+     "logLoss": 0.03822121282019774,
      "leaderBrier": 0
     },
     {
@@ -269,22 +187,22 @@
      "actual": "DeepSeek",
      "leader": "DeepSeek",
      "probs": {
-      "DeepSeek": 0.62,
-      "OpenAI": 0.1255,
-      "Google": 0.102,
+      "DeepSeek": 0.6205,
+      "OpenAI": 0.125,
+      "Google": 0.1015,
       "Meta": 0.054,
-      "Alibaba": 0.034,
+      "Alibaba": 0.0345,
       "Nvidia": 0.021,
       "Mistral": 0.0145,
-      "Z.ai": 0.0125,
-      "StepFun": 0.0045,
+      "Z.ai": 0.013,
       "Anthropic": 0.004,
+      "StepFun": 0.004,
       "SpaceXAI": 0.0035,
       "01 AI": 0.0025,
       "NexusFlow": 0.002
      },
-     "brier": 0.17549249999999997,
-     "logLoss": 0.4780358009429998,
+     "brier": 0.17492849999999996,
+     "logLoss": 0.4772296743374751,
      "leaderBrier": 0
     },
     {
@@ -319,9 +237,9 @@
      "actual": "DeepSeek",
      "leader": "DeepSeek",
      "probs": {
-      "DeepSeek": 0.929,
+      "DeepSeek": 0.9295,
       "OpenAI": 0.022,
-      "Google": 0.015,
+      "Google": 0.0145,
       "Alibaba": 0.01,
       "NexusFlow": 0.0075,
       "Meta": 0.0075,
@@ -331,8 +249,8 @@
       "StepFun": 0.0005,
       "01 AI": 0.0005
      },
-     "brier": 0.005992999999999994,
-     "logLoss": 0.07364654016829848,
+     "brier": 0.005907500000000001,
+     "logLoss": 0.07310847182063836,
      "leaderBrier": 0
     },
     {
@@ -355,22 +273,22 @@
      "actual": "OpenAI",
      "leader": "SpaceXAI",
      "probs": {
-      "SpaceXAI": 0.6575,
+      "SpaceXAI": 0.658,
       "OpenAI": 0.1415,
-      "Google": 0.047,
+      "Google": 0.0465,
       "Meta": 0.0435,
       "NexusFlow": 0.0305,
-      "DeepSeek": 0.018,
+      "DeepSeek": 0.0185,
       "Mistral": 0.0165,
       "Nvidia": 0.0155,
       "01 AI": 0.0145,
-      "Alibaba": 0.01,
+      "Alibaba": 0.0095,
       "Z.ai": 0.0025,
       "Tencent": 0.001,
       "StepFun": 0.001,
       "Anthropic": 0.001
      },
-     "brier": 1.1755159999999998,
+     "brier": 1.1761355,
      "logLoss": 1.9554555618988447,
      "leaderBrier": 2
     },
@@ -381,11 +299,11 @@
      "actual": "OpenAI",
      "leader": "SpaceXAI",
      "probs": {
-      "SpaceXAI": 0.834,
+      "SpaceXAI": 0.8335,
       "OpenAI": 0.0735,
       "Meta": 0.0175,
+      "Google": 0.016,
       "NexusFlow": 0.0155,
-      "Google": 0.0155,
       "DeepSeek": 0.01,
       "Mistral": 0.0095,
       "Nvidia": 0.0065,
@@ -395,7 +313,7 @@
       "Anthropic": 0.0025,
       "StepFun": 0.0015
      },
-     "brier": 1.5550594999999998,
+     "brier": 1.5542414999999998,
      "logLoss": 2.610469872763346,
      "leaderBrier": 2
     },
@@ -406,9 +324,9 @@
      "actual": "OpenAI",
      "leader": "OpenAI",
      "probs": {
-      "OpenAI": 0.957,
-      "SpaceXAI": 0.0095,
+      "OpenAI": 0.958,
       "Meta": 0.009,
+      "SpaceXAI": 0.0085,
       "NexusFlow": 0.0045,
       "Google": 0.004,
       "01 AI": 0.004,
@@ -419,8 +337,8 @@
       "Anthropic": 0.001,
       "Z.ai": 0.0005
      },
-     "brier": 0.0021025000000000037,
-     "logLoss": 0.04395188752918283,
+     "brier": 0.001999500000000004,
+     "logLoss": 0.04290750101127655,
      "leaderBrier": 0
     },
     {
@@ -443,8 +361,8 @@
      "actual": "OpenAI",
      "leader": "OpenAI",
      "probs": {
-      "OpenAI": 0.7245,
-      "SpaceXAI": 0.051,
+      "OpenAI": 0.73,
+      "SpaceXAI": 0.0455,
       "Meta": 0.0375,
       "Anthropic": 0.0375,
       "Google": 0.03,
@@ -457,8 +375,8 @@
       "Z.ai": 0.003,
       "StepFun": 0.001
      },
-     "brier": 0.0846165,
-     "logLoss": 0.32227351722139996,
+     "brier": 0.0810855,
+     "logLoss": 0.31471074483970024,
      "leaderBrier": 0
     },
     {
@@ -468,21 +386,21 @@
      "actual": "OpenAI",
      "leader": "OpenAI",
      "probs": {
-      "OpenAI": 0.8625,
-      "SpaceXAI": 0.037,
+      "OpenAI": 0.875,
+      "SpaceXAI": 0.024,
       "Meta": 0.018,
       "Anthropic": 0.0155,
       "Google": 0.0135,
       "NexusFlow": 0.012,
-      "DeepSeek": 0.0095,
+      "DeepSeek": 0.01,
       "Nvidia": 0.008,
       "01 AI": 0.008,
       "Mistral": 0.0075,
       "Alibaba": 0.0075,
       "Z.ai": 0.001
      },
-     "brier": 0.021497499999999992,
-     "logLoss": 0.1479201300766222,
+     "brier": 0.017433000000000004,
+     "logLoss": 0.13353139262452263,
      "leaderBrier": 0
     },
     {
@@ -530,23 +448,23 @@
      "actual": "OpenAI",
      "leader": "OpenAI",
      "probs": {
-      "OpenAI": 0.7315,
+      "OpenAI": 0.733,
       "Meta": 0.043,
       "Z.ai": 0.0355,
-      "Anthropic": 0.034,
+      "Anthropic": 0.0335,
       "SpaceXAI": 0.027,
-      "01 AI": 0.0225,
       "NexusFlow": 0.0225,
+      "01 AI": 0.022,
       "DeepSeek": 0.0185,
       "Google": 0.0175,
       "Mistral": 0.014,
       "Nvidia": 0.014,
       "StepFun": 0.0135,
       "Alibaba": 0.004,
-      "Tencent": 0.0025
+      "Tencent": 0.002
      },
-     "brier": 0.07934399999999998,
-     "logLoss": 0.312658058521958,
+     "brier": 0.07848250000000001,
+     "logLoss": 0.3106095770954856,
      "leaderBrier": 0
     },
     {
@@ -556,7 +474,7 @@
      "actual": "OpenAI",
      "leader": "OpenAI",
      "probs": {
-      "OpenAI": 0.8635,
+      "OpenAI": 0.864,
       "Z.ai": 0.0215,
       "SpaceXAI": 0.02,
       "Anthropic": 0.019,
@@ -565,14 +483,14 @@
       "NexusFlow": 0.012,
       "StepFun": 0.0115,
       "Nvidia": 0.007,
-      "DeepSeek": 0.0065,
+      "DeepSeek": 0.006,
       "01 AI": 0.0045,
       "Alibaba": 0.004,
       "Mistral": 0.001,
       "Tencent": 0.001
      },
-     "brier": 0.02067049999999999,
-     "logLoss": 0.1467613813954037,
+     "brier": 0.020528000000000005,
+     "logLoss": 0.14618251017808145,
      "leaderBrier": 0
     },
     {
@@ -582,10 +500,10 @@
      "actual": "OpenAI",
      "leader": "OpenAI",
      "probs": {
-      "OpenAI": 0.957,
+      "OpenAI": 0.9565,
+      "Google": 0.0055,
       "Z.ai": 0.0055,
       "Anthropic": 0.0055,
-      "Google": 0.005,
       "StepFun": 0.0045,
       "DeepSeek": 0.0045,
       "SpaceXAI": 0.004,
@@ -597,8 +515,8 @@
       "Alibaba": 0.001,
       "Mistral": 0.001
      },
-     "brier": 0.002026500000000003,
-     "logLoss": 0.04395188752918283,
+     "brier": 0.0020749999999999983,
+     "logLoss": 0.04447449010182947,
      "leaderBrier": 0
     },
     {
@@ -621,7 +539,7 @@
      "actual": "Google",
      "leader": "OpenAI",
      "probs": {
-      "OpenAI": 0.7735,
+      "OpenAI": 0.774,
       "Meta": 0.042,
       "Z.ai": 0.0385,
       "SpaceXAI": 0.0325,
@@ -631,13 +549,13 @@
       "StepFun": 0.0145,
       "01 AI": 0.014,
       "Anthropic": 0.01,
-      "Google": 0.009,
+      "Google": 0.0085,
       "Tencent": 0.0055,
       "Alibaba": 0.0045,
       "Mistral": 0.0025
      },
-     "brier": 1.5862514999999997,
-     "logLoss": 4.710530701645918,
+     "brier": 1.5880165,
+     "logLoss": 4.767689115485866,
      "leaderBrier": 2
     },
     {
@@ -710,8 +628,8 @@
      "actual": "Google",
      "leader": "Google",
      "probs": {
-      "Google": 0.7465,
-      "OpenAI": 0.061,
+      "Google": 0.746,
+      "OpenAI": 0.0615,
       "Meta": 0.043,
       "SpaceXAI": 0.031,
       "Z.ai": 0.0305,
@@ -723,8 +641,8 @@
       "Mistral": 0.0015,
       "Anthropic": 0.001
      },
-     "brier": 0.07350849999999998,
-     "logLoss": 0.2923596620028919,
+     "brier": 0.0738235,
+     "logLoss": 0.2930296787783762,
      "leaderBrier": 0
     },
     {
@@ -734,8 +652,8 @@
      "actual": "Google",
      "leader": "Google",
      "probs": {
-      "Google": 0.8745,
-      "OpenAI": 0.029,
+      "Google": 0.8735,
+      "OpenAI": 0.03,
       "SpaceXAI": 0.021,
       "Meta": 0.0205,
       "NexusFlow": 0.0155,
@@ -748,8 +666,8 @@
       "Tencent": 0.0005,
       "Anthropic": 0.0005
      },
-     "brier": 0.01799599999999999,
-     "logLoss": 0.13410298452348024,
+     "brier": 0.01830699999999999,
+     "logLoss": 0.13524714940802574,
      "leaderBrier": 0
     },
     {
@@ -795,10 +713,10 @@
      "actual": "Google",
      "leader": "Google",
      "probs": {
-      "Google": 0.692,
-      "OpenAI": 0.093,
+      "Google": 0.6905,
+      "OpenAI": 0.094,
       "Alibaba": 0.0325,
-      "SpaceXAI": 0.0305,
+      "SpaceXAI": 0.031,
       "DeepSeek": 0.03,
       "Meta": 0.0285,
       "Anthropic": 0.022,
@@ -808,8 +726,8 @@
       "01 AI": 0.015,
       "Tencent": 0.0005
      },
-     "brier": 0.10897900000000002,
-     "logLoss": 0.36816932336446756,
+     "brier": 0.11012299999999998,
+     "logLoss": 0.37033930613279026,
      "leaderBrier": 0
     },
     {
@@ -819,12 +737,12 @@
      "actual": "Google",
      "leader": "Google",
      "probs": {
-      "Google": 0.8645,
+      "Google": 0.865,
       "OpenAI": 0.033,
       "SpaceXAI": 0.015,
       "Meta": 0.013,
       "DeepSeek": 0.013,
-      "Alibaba": 0.0125,
+      "Alibaba": 0.012,
       "StepFun": 0.0115,
       "Anthropic": 0.01,
       "Z.ai": 0.009,
@@ -832,8 +750,8 @@
       "01 AI": 0.006,
       "Mistral": 0.0055
      },
-     "brier": 0.020596999999999987,
-     "logLoss": 0.1456039738587918,
+     "brier": 0.0204495,
+     "logLoss": 0.14502577205025774,
      "leaderBrier": 0
     },
     {
@@ -880,13 +798,13 @@
      "actual": "Google",
      "leader": "Google",
      "probs": {
-      "Google": 0.7155,
-      "OpenAI": 0.068,
+      "Google": 0.715,
+      "OpenAI": 0.069,
       "Alibaba": 0.0485,
       "Meta": 0.0275,
-      "DeepSeek": 0.026,
-      "Z.ai": 0.0245,
-      "Anthropic": 0.0225,
+      "DeepSeek": 0.0255,
+      "Z.ai": 0.024,
+      "Anthropic": 0.023,
       "StepFun": 0.018,
       "01 AI": 0.0145,
       "SpaceXAI": 0.0125,
@@ -894,8 +812,8 @@
       "Mistral": 0.006,
       "Tencent": 0.005
      },
-     "brier": 0.09133899999999998,
-     "logLoss": 0.3347736799856314,
+     "brier": 0.09173350000000001,
+     "logLoss": 0.33547273628812946,
      "leaderBrier": 0
     },
     {
@@ -967,12 +885,12 @@
      "actual": "Google",
      "leader": "Google",
      "probs": {
-      "Google": 0.7185,
-      "Alibaba": 0.075,
-      "OpenAI": 0.049,
-      "Z.ai": 0.034,
+      "Google": 0.7195,
+      "Alibaba": 0.0745,
+      "OpenAI": 0.0485,
+      "Z.ai": 0.0345,
       "Anthropic": 0.0305,
-      "DeepSeek": 0.0275,
+      "DeepSeek": 0.027,
       "Tencent": 0.016,
       "StepFun": 0.011,
       "01 AI": 0.0105,
@@ -981,8 +899,8 @@
       "Mistral": 0.0075,
       "Meituan": 0.0005
      },
-     "brier": 0.09085499999999999,
-     "logLoss": 0.3305895734630574,
+     "brier": 0.09017649999999998,
+     "logLoss": 0.3291987526547145,
      "leaderBrier": 0
     },
     {
@@ -993,7 +911,7 @@
      "leader": "Google",
      "probs": {
       "Google": 0.864,
-      "Alibaba": 0.029,
+      "Alibaba": 0.0295,
       "OpenAI": 0.028,
       "Z.ai": 0.019,
       "DeepSeek": 0.0145,
@@ -1002,10 +920,10 @@
       "Tencent": 0.008,
       "NexusFlow": 0.0055,
       "Mistral": 0.0035,
-      "SpaceXAI": 0.003,
+      "SpaceXAI": 0.0025,
       "Meituan": 0.001
      },
-     "brier": 0.021115000000000002,
+     "brier": 0.0211415,
      "logLoss": 0.14618251017808145,
      "leaderBrier": 0
     },
@@ -1052,21 +970,21 @@
      "actual": "Google",
      "leader": "Google",
      "probs": {
-      "Google": 0.724,
-      "Alibaba": 0.064,
-      "OpenAI": 0.049,
+      "Google": 0.7235,
+      "Alibaba": 0.065,
+      "OpenAI": 0.0495,
       "DeepSeek": 0.0325,
       "Z.ai": 0.026,
-      "Anthropic": 0.0255,
+      "Anthropic": 0.025,
       "StepFun": 0.022,
       "Tencent": 0.017,
       "NexusFlow": 0.014,
-      "SpaceXAI": 0.014,
+      "SpaceXAI": 0.0135,
       "Mistral": 0.0105,
       "Meituan": 0.0015
      },
-     "brier": 0.08633300000000001,
-     "logLoss": 0.3229638865964207,
+     "brier": 0.08674849999999998,
+     "logLoss": 0.32365473291059843,
      "leaderBrier": 0
     },
     {
@@ -1076,21 +994,21 @@
      "actual": "Google",
      "leader": "Google",
      "probs": {
-      "Google": 0.8995,
+      "Google": 0.899,
       "OpenAI": 0.0195,
       "Alibaba": 0.018,
-      "SpaceXAI": 0.014,
+      "SpaceXAI": 0.0145,
+      "Anthropic": 0.0085,
       "StepFun": 0.008,
       "DeepSeek": 0.008,
       "NexusFlow": 0.008,
-      "Anthropic": 0.008,
       "Z.ai": 0.0075,
       "Tencent": 0.0055,
-      "Mistral": 0.003,
+      "Mistral": 0.0025,
       "Baidu": 0.001
      },
-     "brier": 0.011353000000000007,
-     "logLoss": 0.1059162255915493,
+     "brier": 0.011473499999999996,
+     "logLoss": 0.10647224451051676,
      "leaderBrier": 0
     },
     {
@@ -1136,21 +1054,21 @@
      "actual": "Google",
      "leader": "Google",
      "probs": {
-      "Google": 0.775,
-      "OpenAI": 0.052,
-      "Anthropic": 0.0315,
-      "Alibaba": 0.0295,
+      "Google": 0.776,
+      "OpenAI": 0.051,
+      "Anthropic": 0.031,
+      "Alibaba": 0.029,
       "SpaceXAI": 0.023,
-      "Z.ai": 0.0205,
+      "Z.ai": 0.021,
       "StepFun": 0.0175,
-      "DeepSeek": 0.016,
+      "DeepSeek": 0.0165,
       "Tencent": 0.016,
       "Baidu": 0.012,
       "Mistral": 0.0065,
       "Meituan": 0.0005
      },
-     "brier": 0.05714549999999999,
-     "logLoss": 0.25489224962879004,
+     "brier": 0.05656999999999999,
+     "logLoss": 0.25360275879891825,
      "leaderBrier": 0
     },
     {
@@ -1160,8 +1078,8 @@
      "actual": "Google",
      "leader": "Google",
      "probs": {
-      "Google": 0.9085,
-      "OpenAI": 0.0215,
+      "Google": 0.908,
+      "OpenAI": 0.022,
       "Anthropic": 0.017,
       "SpaceXAI": 0.013,
       "Alibaba": 0.0115,
@@ -1172,8 +1090,8 @@
       "Baidu": 0.0035,
       "Mistral": 0.002
      },
-     "brier": 0.009575500000000004,
-     "logLoss": 0.0959603911459112,
+     "brier": 0.009688999999999994,
+     "logLoss": 0.09651090038084373,
      "leaderBrier": 0
     },
     {
@@ -1219,20 +1137,20 @@
      "actual": "Google",
      "leader": "Google",
      "probs": {
-      "Google": 0.8085,
-      "OpenAI": 0.045,
+      "Google": 0.8095,
+      "OpenAI": 0.0445,
       "SpaceXAI": 0.026,
-      "Anthropic": 0.025,
-      "Alibaba": 0.022,
+      "Anthropic": 0.0255,
+      "Alibaba": 0.0215,
       "Tencent": 0.017,
       "StepFun": 0.017,
       "DeepSeek": 0.013,
       "Z.ai": 0.0105,
-      "Baidu": 0.0095,
+      "Baidu": 0.009,
       "Mistral": 0.0065
      },
-     "brier": 0.041472,
-     "logLoss": 0.21257459996497552,
+     "brier": 0.0410395,
+     "logLoss": 0.21133850586444725,
      "leaderBrier": 0
     },
     {
@@ -1300,21 +1218,21 @@
      "actual": "Anthropic",
      "leader": "Anthropic",
      "probs": {
-      "Anthropic": 0.786,
-      "Google": 0.092,
+      "Anthropic": 0.7835,
+      "Google": 0.0935,
       "DeepSeek": 0.045,
       "Mistral": 0.0225,
       "Tencent": 0.0115,
-      "OpenAI": 0.011,
+      "OpenAI": 0.0115,
       "Baidu": 0.009,
       "Alibaba": 0.0075,
-      "Z.ai": 0.006,
+      "Z.ai": 0.0065,
       "SpaceXAI": 0.004,
       "ByteDance": 0.0035,
       "Moonshot": 0.002
      },
-     "brier": 0.05724999999999999,
-     "logLoss": 0.24079848655293046,
+     "brier": 0.05862200000000001,
+     "logLoss": 0.24398421718606156,
      "leaderBrier": 0
     },
     {
@@ -1384,13 +1302,13 @@
      "actual": "Anthropic",
      "leader": "Anthropic",
      "probs": {
-      "Anthropic": 0.744,
+      "Anthropic": 0.743,
       "Google": 0.073,
       "Mistral": 0.0395,
       "DeepSeek": 0.0375,
       "SpaceXAI": 0.0265,
-      "OpenAI": 0.022,
-      "Alibaba": 0.017,
+      "OpenAI": 0.0225,
+      "Alibaba": 0.0175,
       "Baidu": 0.0115,
       "Tencent": 0.01,
       "Amazon": 0.006,
@@ -1398,8 +1316,8 @@
       "Moonshot": 0.004,
       "ByteDance": 0.004
      },
-     "brier": 0.07563199999999999,
-     "logLoss": 0.2957142441490452,
+     "brier": 0.07618449999999999,
+     "logLoss": 0.2970592342643779,
      "leaderBrier": 0
     },
     {
@@ -1409,22 +1327,22 @@
      "actual": "Anthropic",
      "leader": "Anthropic",
      "probs": {
-      "Anthropic": 0.8235,
-      "Google": 0.041,
+      "Anthropic": 0.8245,
+      "Google": 0.0405,
       "OpenAI": 0.033,
       "DeepSeek": 0.0215,
       "Z.ai": 0.02,
       "Mistral": 0.0185,
       "Alibaba": 0.017,
-      "SpaceXAI": 0.0085,
+      "SpaceXAI": 0.008,
       "ByteDance": 0.005,
       "Baidu": 0.0045,
       "Tencent": 0.003,
       "Moonshot": 0.0025,
       "Amazon": 0.002
      },
-     "brier": 0.03555249999999999,
-     "logLoss": 0.194191729364442,
+     "brier": 0.03515149999999999,
+     "logLoss": 0.19297813698248345,
      "leaderBrier": 0
     },
     {
@@ -1472,24 +1390,24 @@
      "actual": "Anthropic",
      "leader": "Anthropic",
      "probs": {
-      "Anthropic": 0.7005,
-      "Google": 0.075,
+      "Anthropic": 0.7015,
+      "Google": 0.0755,
       "OpenAI": 0.045,
       "Alibaba": 0.0315,
       "Mistral": 0.029,
       "DeepSeek": 0.025,
       "Z.ai": 0.021,
       "SpaceXAI": 0.0175,
-      "Tencent": 0.0145,
+      "Tencent": 0.015,
       "ByteDance": 0.011,
-      "Meta": 0.0105,
       "Baidu": 0.0095,
+      "Meta": 0.0085,
       "Moonshot": 0.004,
       "": 0.0035,
       "Amazon": 0.0025
      },
-     "brier": 0.10112199999999999,
-     "logLoss": 0.35596091320507534,
+     "brier": 0.10057599999999998,
+     "logLoss": 0.3545343794396214,
      "leaderBrier": 0
     },
     {
@@ -1499,9 +1417,9 @@
      "actual": "Anthropic",
      "leader": "Anthropic",
      "probs": {
-      "Anthropic": 0.8395,
+      "Anthropic": 0.84,
       "Google": 0.0415,
-      "OpenAI": 0.0255,
+      "OpenAI": 0.025,
       "Alibaba": 0.0175,
       "Mistral": 0.015,
       "DeepSeek": 0.013,
@@ -1515,8 +1433,8 @@
       "Moonshot": 0.0015,
       "Amazon": 0.001
      },
-     "brier": 0.029185999999999993,
-     "logLoss": 0.1749488024645415,
+     "brier": 0.029000500000000012,
+     "logLoss": 0.1743533871447778,
      "leaderBrier": 0
     },
     {
@@ -1566,24 +1484,24 @@
      "actual": "Anthropic",
      "leader": "Anthropic",
      "probs": {
-      "Anthropic": 0.6905,
+      "Anthropic": 0.6915,
       "Google": 0.067,
       "Baidu": 0.034,
-      "Alibaba": 0.032,
+      "Alibaba": 0.0315,
       "Mistral": 0.0305,
       "OpenAI": 0.029,
       "DeepSeek": 0.025,
-      "Z.ai": 0.0225,
-      "Amazon": 0.0155,
-      "SpaceXAI": 0.015,
+      "Z.ai": 0.022,
+      "SpaceXAI": 0.0155,
+      "Amazon": 0.015,
       "ByteDance": 0.0145,
       "": 0.012,
       "Meta": 0.0085,
       "Moonshot": 0.0035,
       "Xiaomi": 0.0005
      },
-     "brier": 0.10626599999999999,
-     "logLoss": 0.37033930613279026,
+     "brier": 0.105594,
+     "logLoss": 0.36889212787732417,
      "leaderBrier": 0
     },
     {
@@ -1593,7 +1511,7 @@
      "actual": "Anthropic",
      "leader": "Anthropic",
      "probs": {
-      "Anthropic": 0.8255,
+      "Anthropic": 0.826,
       "Google": 0.04,
       "SpaceXAI": 0.022,
       "Alibaba": 0.022,
@@ -1602,15 +1520,15 @@
       "Z.ai": 0.0115,
       "Mistral": 0.011,
       "Amazon": 0.011,
-      "DeepSeek": 0.009,
+      "DeepSeek": 0.0085,
       "ByteDance": 0.007,
       "": 0.006,
       "Moonshot": 0.0025,
       "Xiaomi": 0.001,
       "Meta": 0.001
      },
-     "brier": 0.034032,
-     "logLoss": 0.19176601562195433,
+     "brier": 0.033849000000000025,
+     "logLoss": 0.19116050546115904,
      "leaderBrier": 0
     },
     {
@@ -1620,13 +1538,13 @@
      "actual": "Anthropic",
      "leader": "Anthropic",
      "probs": {
-      "Anthropic": 0.932,
+      "Anthropic": 0.9325,
       "Google": 0.016,
       "SpaceXAI": 0.01,
       "OpenAI": 0.007,
       "Mistral": 0.0065,
-      "Alibaba": 0.0055,
       "Baidu": 0.005,
+      "Alibaba": 0.005,
       "Z.ai": 0.0045,
       "DeepSeek": 0.0035,
       "ByteDance": 0.0035,
@@ -1635,8 +1553,8 @@
       "Meta": 0.001,
       "Moonshot": 0.0005
      },
-     "brier": 0.005185499999999994,
-     "logLoss": 0.07042246429654582,
+     "brier": 0.005112500000000002,
+     "logLoss": 0.06988612746416645,
      "leaderBrier": 0
     },
     {
@@ -1659,14 +1577,14 @@
      "actual": "Anthropic",
      "leader": "Anthropic",
      "probs": {
-      "Anthropic": 0.6685,
-      "Google": 0.06,
+      "Anthropic": 0.667,
+      "Google": 0.0605,
       "SpaceXAI": 0.053,
-      "Alibaba": 0.0355,
+      "Alibaba": 0.036,
       "Mistral": 0.0305,
       "DeepSeek": 0.0255,
+      "Z.ai": 0.0205,
       "OpenAI": 0.02,
-      "Z.ai": 0.02,
       "Baidu": 0.0195,
       "Moonshot": 0.019,
       "": 0.0155,
@@ -1675,8 +1593,8 @@
       "Meta": 0.006,
       "Xiaomi": 0.0015
      },
-     "brier": 0.121288,
-     "logLoss": 0.4027188824401392,
+     "brier": 0.12240099999999997,
+     "logLoss": 0.4049652330665133,
      "leaderBrier": 0
     },
     {
@@ -1688,8 +1606,8 @@
      "probs": {
       "Anthropic": 0.843,
       "SpaceXAI": 0.027,
-      "Alibaba": 0.024,
-      "Google": 0.022,
+      "Alibaba": 0.0235,
+      "Google": 0.0225,
       "OpenAI": 0.015,
       "Z.ai": 0.0135,
       "DeepSeek": 0.0125,
@@ -1702,7 +1620,7 @@
       "Meta": 0.002,
       "Xiaomi": 0.0005
      },
-     "brier": 0.027320000000000004,
+     "brier": 0.027318500000000006,
      "logLoss": 0.17078832098028163,
      "leaderBrier": 0
     },
@@ -1752,24 +1670,24 @@
      "actual": "Anthropic",
      "leader": "Anthropic",
      "probs": {
-      "Anthropic": 0.6935,
-      "SpaceXAI": 0.054,
-      "Google": 0.0485,
+      "Anthropic": 0.695,
+      "SpaceXAI": 0.053,
+      "Google": 0.049,
       "Alibaba": 0.035,
       "Mistral": 0.025,
-      "Baidu": 0.0215,
+      "Baidu": 0.021,
       "OpenAI": 0.0195,
       "": 0.0185,
       "Moonshot": 0.0175,
       "Amazon": 0.016,
       "ByteDance": 0.014,
       "DeepSeek": 0.0135,
-      "Z.ai": 0.013,
+      "Z.ai": 0.0125,
       "Meta": 0.0095,
       "Xiaomi": 0.001
      },
-     "brier": 0.103446,
-     "logLoss": 0.3660040392272508,
+     "brier": 0.10243650000000003,
+     "logLoss": 0.363843433417345,
      "leaderBrier": 0
     },
     {
@@ -1779,14 +1697,14 @@
      "actual": "Anthropic",
      "leader": "Anthropic",
      "probs": {
-      "Anthropic": 0.856,
-      "Google": 0.03,
+      "Anthropic": 0.857,
+      "Google": 0.0295,
       "SpaceXAI": 0.0225,
       "Mistral": 0.0155,
       "Alibaba": 0.0125,
       "OpenAI": 0.011,
       "Amazon": 0.01,
-      "Meta": 0.01,
+      "Meta": 0.0095,
       "Baidu": 0.008,
       "Z.ai": 0.007,
       "": 0.0055,
@@ -1794,8 +1712,8 @@
       "ByteDance": 0.005,
       "Moonshot": 0.0015
      },
-     "brier": 0.023060500000000005,
-     "logLoss": 0.15548490284039498,
+     "brier": 0.022734000000000004,
+     "logLoss": 0.15431736038435728,
      "leaderBrier": 0
     },
     {
@@ -1805,7 +1723,7 @@
      "actual": "Anthropic",
      "leader": "Anthropic",
      "probs": {
-      "Anthropic": 0.952,
+      "Anthropic": 0.9515,
       "Z.ai": 0.0105,
       "SpaceXAI": 0.008,
       "Google": 0.0065,
@@ -1817,10 +1735,11 @@
       "Meta": 0.0015,
       "Baidu": 0.001,
       "": 0.0005,
+      "Moonshot": 0.0005,
       "ByteDance": 0.0005
      },
-     "brier": 0.0026035000000000034,
-     "logLoss": 0.04919024419077178,
+     "brier": 0.002651999999999998,
+     "logLoss": 0.04971559224593286,
      "leaderBrier": 0
     },
     {
@@ -1843,12 +1762,12 @@
      "actual": "Anthropic",
      "leader": "Anthropic",
      "probs": {
-      "Anthropic": 0.683,
+      "Anthropic": 0.68,
       "Baidu": 0.0535,
-      "Google": 0.0435,
+      "Google": 0.0445,
       "SpaceXAI": 0.0425,
-      "Alibaba": 0.0385,
-      "Z.ai": 0.025,
+      "Alibaba": 0.0395,
+      "Z.ai": 0.026,
       "Mistral": 0.0205,
       "Meta": 0.017,
       "ByteDance": 0.0155,
@@ -1858,8 +1777,8 @@
       "Amazon": 0.013,
       "Moonshot": 0.0045
      },
-     "brier": 0.11092999999999996,
-     "logLoss": 0.3812604194113469,
+     "brier": 0.11305799999999995,
+     "logLoss": 0.38566248081198456,
      "leaderBrier": 0
     },
     {
@@ -1895,9 +1814,9 @@
      "actual": "Anthropic",
      "leader": "Anthropic",
      "probs": {
-      "Anthropic": 0.9325,
+      "Anthropic": 0.932,
       "Google": 0.0125,
-      "Baidu": 0.012,
+      "Baidu": 0.0125,
       "SpaceXAI": 0.009,
       "OpenAI": 0.0075,
       "Meta": 0.005,
@@ -1910,8 +1829,8 @@
       "Moonshot": 0.0015,
       "ByteDance": 0.0015
      },
-     "brier": 0.005086000000000001,
-     "logLoss": 0.06988612746416645,
+     "brier": 0.0051659999999999935,
+     "logLoss": 0.07042246429654582,
      "leaderBrier": 0
     },
     {
@@ -1934,12 +1853,12 @@
      "actual": "Google",
      "leader": "Anthropic",
      "probs": {
-      "Anthropic": 0.674,
+      "Anthropic": 0.6725,
       "Google": 0.0775,
       "Baidu": 0.054,
       "OpenAI": 0.0515,
-      "SpaceXAI": 0.0355,
-      "Meta": 0.0275,
+      "SpaceXAI": 0.0365,
+      "Meta": 0.028,
       "": 0.0175,
       "Alibaba": 0.014,
       "Amazon": 0.011,
@@ -1948,7 +1867,7 @@
       "ByteDance": 0.01,
       "Z.ai": 0.0065
      },
-     "brier": 1.3138530000000002,
+     "brier": 1.3119329999999998,
      "logLoss": 2.557477342622836,
      "leaderBrier": 2
     },
@@ -1959,9 +1878,9 @@
      "actual": "Google",
      "leader": "Anthropic",
      "probs": {
-      "Anthropic": 0.8275,
+      "Anthropic": 0.827,
       "Google": 0.043,
-      "Baidu": 0.025,
+      "Baidu": 0.0255,
       "OpenAI": 0.0235,
       "SpaceXAI": 0.02,
       "Meta": 0.015,
@@ -1973,7 +1892,7 @@
       "Z.ai": 0.005,
       "Moonshot": 0.003
      },
-     "brier": 1.6027479999999998,
+     "brier": 1.6019459999999994,
      "logLoss": 3.146555163288575,
      "leaderBrier": 2
     },
@@ -1984,11 +1903,11 @@
      "actual": "Google",
      "leader": "Anthropic",
      "probs": {
-      "Anthropic": 0.9505,
+      "Anthropic": 0.951,
       "Baidu": 0.0075,
       "SpaceXAI": 0.007,
       "Google": 0.0065,
-      "OpenAI": 0.0065,
+      "OpenAI": 0.006,
       "Z.ai": 0.005,
       "Meta": 0.003,
       "Alibaba": 0.003,
@@ -1999,7 +1918,7 @@
       "ByteDance": 0.0015,
       "Xiaomi": 0.001
      },
-     "brier": 1.8907049999999996,
+     "brier": 1.8916494999999995,
      "logLoss": 5.035953102080546,
      "leaderBrier": 2
     },
@@ -2023,23 +1942,23 @@
      "actual": "Google",
      "leader": "Google",
      "probs": {
-      "Google": 0.649,
-      "Anthropic": 0.0875,
-      "Baidu": 0.0745,
+      "Google": 0.6465,
+      "Anthropic": 0.0885,
+      "Baidu": 0.075,
       "OpenAI": 0.05,
-      "SpaceXAI": 0.0315,
-      "Z.ai": 0.0205,
+      "SpaceXAI": 0.032,
+      "Z.ai": 0.02,
       "ByteDance": 0.0155,
-      "Moonshot": 0.015,
+      "Moonshot": 0.0155,
       "Amazon": 0.0145,
-      "Meta": 0.014,
+      "Meta": 0.0145,
       "": 0.012,
       "Mistral": 0.0075,
       "Alibaba": 0.005,
       "Xiaomi": 0.0035
      },
-     "brier": 0.141429,
-     "logLoss": 0.432322562278047,
+     "brier": 0.14348200000000003,
+     "logLoss": 0.4361820807702249,
      "leaderBrier": 0
     },
     {
@@ -2049,8 +1968,8 @@
      "actual": "Google",
      "leader": "Google",
      "probs": {
-      "Google": 0.8075,
-      "Anthropic": 0.071,
+      "Google": 0.807,
+      "Anthropic": 0.0715,
       "Baidu": 0.029,
       "OpenAI": 0.02,
       "SpaceXAI": 0.0175,
@@ -2064,8 +1983,8 @@
       "Xiaomi": 0.002,
       "Alibaba": 0.002
      },
-     "brier": 0.044078499999999986,
-     "logLoss": 0.21381222388532545,
+     "brier": 0.04434249999999997,
+     "logLoss": 0.2144316107121882,
      "leaderBrier": 0
     },
     {
@@ -2106,55 +2025,145 @@
      "brier": 0,
      "logLoss": 0,
      "leaderBrier": 0
+    },
+    {
+     "month": "2026-11",
+     "h": 15,
+     "asOf": "2026-11-11",
+     "actual": "Google",
+     "leader": "Google",
+     "probs": {
+      "Google": 0.688,
+      "Baidu": 0.059,
+      "Anthropic": 0.054,
+      "OpenAI": 0.0525,
+      "SpaceXAI": 0.0305,
+      "Z.ai": 0.026,
+      "Moonshot": 0.02,
+      "ByteDance": 0.0145,
+      "Amazon": 0.0145,
+      "Meta": 0.014,
+      "Mistral": 0.012,
+      "": 0.0095,
+      "Alibaba": 0.005,
+      "Xiaomi": 0.0005
+     },
+     "brier": 0.1093795,
+     "logLoss": 0.37396644104879345,
+     "leaderBrier": 0
+    },
+    {
+     "month": "2026-11",
+     "h": 7,
+     "asOf": "2026-11-22",
+     "actual": "Google",
+     "leader": "Google",
+     "probs": {
+      "Google": 0.8825,
+      "Anthropic": 0.024,
+      "Baidu": 0.022,
+      "OpenAI": 0.016,
+      "Z.ai": 0.012,
+      "SpaceXAI": 0.008,
+      "": 0.008,
+      "Meta": 0.0075,
+      "ByteDance": 0.006,
+      "Amazon": 0.005,
+      "Moonshot": 0.0045,
+      "Mistral": 0.0035,
+      "Alibaba": 0.001
+     },
+     "brier": 0.01554500000000001,
+     "logLoss": 0.12499649017468527,
+     "leaderBrier": 0
+    },
+    {
+     "month": "2026-11",
+     "h": 3,
+     "asOf": "2026-11-22",
+     "actual": "Google",
+     "leader": "Google",
+     "probs": {
+      "Google": 0.9525,
+      "Anthropic": 0.011,
+      "Baidu": 0.0095,
+      "Z.ai": 0.0045,
+      "Meta": 0.004,
+      "Moonshot": 0.0035,
+      "SpaceXAI": 0.0035,
+      "OpenAI": 0.0035,
+      "ByteDance": 0.003,
+      "Amazon": 0.0015,
+      "": 0.0015,
+      "Xiaomi": 0.001,
+      "Mistral": 0.0005,
+      "Alibaba": 0.0005
+     },
+     "brier": 0.0025554999999999987,
+     "logLoss": 0.04866517198128101,
+     "leaderBrier": 0
+    },
+    {
+     "month": "2026-11",
+     "h": 1,
+     "asOf": "2026-11-22",
+     "actual": "Google",
+     "leader": "Google",
+     "probs": {
+      "Google": 1
+     },
+     "brier": 0,
+     "logLoss": 0,
+     "leaderBrier": 0
     }
    ],
    "n": 96,
-   "brier": 0.19478621874999993,
-   "logLoss": 0.5497289933453082,
+   "brier": 0.19514515624999987,
+   "logLoss": 0.55135473972552,
    "hitRate": 0.8958333333333334,
    "leaderBrier": 0.20833333333333334,
    "calibration": [
     {
      "bin": 0,
-     "n": 842,
-     "meanP": 0.01277315914489312,
-     "freq": 0.009501187648456057
+     "n": 851,
+     "meanP": 0.012727967097532314,
+     "freq": 0.009400705052878966
     },
     {
      "bin": 0.1,
      "n": 3,
-     "meanP": 0.123,
+     "meanP": 0.12266666666666666,
      "freq": 0.3333333333333333
     },
     {
      "bin": 0.6,
-     "n": 9,
-     "meanP": 0.6697777777777777,
-     "freq": 0.7777777777777778
+     "n": 10,
+     "meanP": 0.67095,
+     "freq": 0.8
     },
     {
      "bin": 0.7,
-     "n": 12,
-     "meanP": 0.7406666666666667,
-     "freq": 0.9166666666666666
+     "n": 11,
+     "meanP": 0.7404545454545454,
+     "freq": 0.9090909090909091
     },
     {
      "bin": 0.8,
      "n": 24,
-     "meanP": 0.8487500000000002,
+     "meanP": 0.8487083333333335,
      "freq": 0.8333333333333334
     },
     {
      "bin": 0.9,
      "n": 51,
-     "meanP": 0.9723529411764705,
+     "meanP": 0.9720980392156865,
      "freq": 0.9411764705882353
     }
    ],
    "market": {
     "n": 72,
-    "brier": 0.07469586458333338,
-    "oursBrierSame": 0.4146265972222223,
+    "brier": 0.07469599652777782,
+    "oursBrierSame": 0.41514318055555566,
     "proxyAgreement": 0.7222222222222222,
     "rows": [
      {
@@ -2171,7 +2180,7 @@
        "Alibaba": 0.0025
       },
       "brier": 1.416975,
-      "oursBrier": 1.4154925
+      "oursBrier": 1.4159285000000001
      },
      {
       "month": "2025-02",
@@ -2202,7 +2211,7 @@
        "Alibaba": 0.0025
       },
       "brier": 0.02729999999999999,
-      "oursBrier": 1.8639930000000002
+      "oursBrier": 1.8649075000000002
      },
      {
       "month": "2025-02",
@@ -2225,11 +2234,10 @@
        "Google": 0.065,
        "OpenAI": 0.125,
        "Meta": 0.0035,
-       "Alibaba": 0.0045,
        "DeepSeek": 0.0145
       },
-      "brier": 0.8900927500000002,
-      "oursBrier": 1.3645159999999998
+      "brier": 0.8900725000000002,
+      "oursBrier": 1.3661355
      },
      {
       "month": "2025-03",
@@ -2243,7 +2251,7 @@
        "DeepSeek": 0.0055
       },
       "brier": 0.9041065,
-      "oursBrier": 1.6710595
+      "oursBrier": 1.6692414999999998
      },
      {
       "month": "2025-03",
@@ -2255,7 +2263,7 @@
        "OpenAI": 0.004
       },
       "brier": 0.0008000000000000013,
-      "oursBrier": 1.9081024999999996
+      "oursBrier": 1.9099994999999996
      },
      {
       "month": "2025-03",
@@ -2283,7 +2291,7 @@
        "Alibaba": 0.0105
       },
       "brier": 0.24256375000000002,
-      "oursBrier": 1.4736165
+      "oursBrier": 1.4810855
      },
      {
       "month": "2025-04",
@@ -2293,11 +2301,12 @@
       "probs": {
        "Google": 0.75,
        "OpenAI": 0.235,
+       "DeepSeek": 0.0065,
        "Anthropic": 0.0025,
        "Meta": 0.0035
       },
-      "brier": 0.1177435,
-      "oursBrier": 1.7194975000000003
+      "brier": 0.11778575,
+      "oursBrier": 1.7404330000000003
      },
      {
       "month": "2025-04",
@@ -2336,7 +2345,7 @@
        "Anthropic": 0.018
       },
       "brier": 0.04261499999999997,
-      "oursBrier": 1.5073440000000002
+      "oursBrier": 1.5094825
      },
      {
       "month": "2025-05",
@@ -2350,7 +2359,7 @@
        "Anthropic": 0.056
       },
       "brier": 0.012293499999999995,
-      "oursBrier": 1.7216704999999997
+      "oursBrier": 1.7225279999999994
      },
      {
       "month": "2025-05",
@@ -2362,7 +2371,7 @@
        "OpenAI": 0.013
       },
       "brier": 0.0016512499999999982,
-      "oursBrier": 1.9060264999999994
+      "oursBrier": 1.9040749999999997
      },
      {
       "month": "2025-05",
@@ -2388,7 +2397,7 @@
        "Meta": 0.0035
       },
       "brier": 0.007253249999999994,
-      "oursBrier": 0.07350849999999998
+      "oursBrier": 0.0738235
      },
      {
       "month": "2025-07",
@@ -2401,7 +2410,7 @@
        "Meta": 0.0015
       },
       "brier": 0.0041832500000000055,
-      "oursBrier": 0.01799599999999999
+      "oursBrier": 0.01830699999999999
      },
      {
       "month": "2025-07",
@@ -2439,7 +2448,7 @@
        "Alibaba": 0.0005
       },
       "brier": 0.006726749999999994,
-      "oursBrier": 0.10897900000000002
+      "oursBrier": 0.11012299999999998
      },
      {
       "month": "2025-08",
@@ -2455,7 +2464,7 @@
        "Alibaba": 0.0005
       },
       "brier": 0.0010827500000000017,
-      "oursBrier": 0.020596999999999987
+      "oursBrier": 0.0204495
      },
      {
       "month": "2025-08",
@@ -2495,7 +2504,7 @@
        "Z.ai": 0.0015
       },
       "brier": 0.003728000000000006,
-      "oursBrier": 0.09133899999999998
+      "oursBrier": 0.09173350000000001
      },
      {
       "month": "2025-09",
@@ -2549,7 +2558,7 @@
        "Tencent": 0.0015
       },
       "brier": 0.0015120000000000023,
-      "oursBrier": 0.09085499999999999
+      "oursBrier": 0.09017649999999998
      },
      {
       "month": "2025-10",
@@ -2565,7 +2574,7 @@
        "Z.ai": 0.003
       },
       "brier": 0.0007825000000000011,
-      "oursBrier": 0.021115000000000002
+      "oursBrier": 0.0211415
      },
      {
       "month": "2025-10",
@@ -2606,7 +2615,7 @@
        "Mistral": 0.0015
       },
       "brier": 0.00514875,
-      "oursBrier": 0.08633300000000001
+      "oursBrier": 0.08674849999999998
      },
      {
       "month": "2025-11",
@@ -2619,7 +2628,7 @@
        "Alibaba": 0.002
       },
       "brier": 0.0003290000000000005,
-      "oursBrier": 0.011353000000000007
+      "oursBrier": 0.011473499999999996
      },
      {
       "month": "2025-11",
@@ -2657,7 +2666,7 @@
        "DeepSeek": 0.0015
       },
       "brier": 0.003173249999999999,
-      "oursBrier": 0.041472
+      "oursBrier": 0.0410395
      },
      {
       "month": "2026-01",
@@ -2708,7 +2717,7 @@
        "Mistral": 0.0005
       },
       "brier": 0.14776225000000004,
-      "oursBrier": 0.05724999999999999
+      "oursBrier": 0.05862200000000001
      },
      {
       "month": "2026-02",
@@ -2763,7 +2772,7 @@
        "Mistral": 0.0005
       },
       "brier": 0.009991749999999995,
-      "oursBrier": 0.07563199999999999
+      "oursBrier": 0.07618449999999999
      },
      {
       "month": "2026-03",
@@ -2780,7 +2789,7 @@
        "Mistral": 0.0005
       },
       "brier": 0.0013057499999999988,
-      "oursBrier": 0.03555249999999999
+      "oursBrier": 0.03515149999999999
      },
      {
       "month": "2026-03",
@@ -2817,11 +2826,10 @@
        "Alibaba": 0.0015,
        "ByteDance": 0.0015,
        "Z.ai": 0.0015,
-       "Mistral": 0.0015,
-       "Meta": 0.0035
+       "Mistral": 0.0015
       },
-      "brier": 1.00201425,
-      "oursBrier": 0.10112199999999999
+      "brier": 1.002002,
+      "oursBrier": 0.10057599999999998
      },
      {
       "month": "2026-04",
@@ -2838,7 +2846,7 @@
        "DeepSeek": 0.0015
       },
       "brier": 0.18303600000000006,
-      "oursBrier": 0.029185999999999993
+      "oursBrier": 0.029000500000000012
      },
      {
       "month": "2026-04",
@@ -2882,7 +2890,7 @@
        "DeepSeek": 0.0005
       },
       "brier": 0.06856599999999997,
-      "oursBrier": 0.10626599999999999
+      "oursBrier": 0.105594
      },
      {
       "month": "2026-05",
@@ -2900,7 +2908,7 @@
        "Mistral": 0.0005
       },
       "brier": 0.00044774999999999844,
-      "oursBrier": 0.034032
+      "oursBrier": 0.033849000000000025
      },
      {
       "month": "2026-05",
@@ -2912,7 +2920,7 @@
        "Google": 0.005
       },
       "brier": 0.00015724999999999897,
-      "oursBrier": 0.005185499999999994
+      "oursBrier": 0.005112500000000002
      },
      {
       "month": "2026-05",
@@ -2944,7 +2952,7 @@
        "ByteDance": 0.0005
       },
       "brier": 0.01540150000000001,
-      "oursBrier": 0.121288
+      "oursBrier": 0.12240099999999997
      },
      {
       "month": "2026-06",
@@ -2961,7 +2969,7 @@
        "Mistral": 0.0005
       },
       "brier": 0.0005097499999999987,
-      "oursBrier": 0.027320000000000004
+      "oursBrier": 0.027318500000000006
      },
      {
       "month": "2026-06",
@@ -3004,7 +3012,7 @@
        "ByteDance": 0.0005
       },
       "brier": 0.0010119999999999986,
-      "oursBrier": 0.103446
+      "oursBrier": 0.10243650000000003
      },
      {
       "month": "2026-07",
@@ -3017,11 +3025,10 @@
        "OpenAI": 0.0025,
        "Alibaba": 0.0005,
        "Mistral": 0.0005,
-       "Meta": 0.0005,
        "Amazon": 0.0005
       },
-      "brier": 0.00012774999999999912,
-      "oursBrier": 0.023060500000000005
+      "brier": 0.00012749999999999911,
+      "oursBrier": 0.022734000000000004
      },
      {
       "month": "2026-07",
@@ -3033,7 +3040,7 @@
        "Z.ai": 0.0005
       },
       "brier": 0.000030499999999999444,
-      "oursBrier": 0.0026035000000000034
+      "oursBrier": 0.002651999999999998
      },
      {
       "month": "2026-07",
@@ -3065,7 +3072,7 @@
        "Mistral": 0.0005
       },
       "brier": 0.001889250000000003,
-      "oursBrier": 0.12085299999999997
+      "oursBrier": 0.12193300000000001
      },
      {
       "month": "2026-09",
@@ -3082,7 +3089,7 @@
        "SpaceXAI": 0.0005
       },
       "brier": 0.00037050000000000044,
-      "oursBrier": 0.033748
+      "oursBrier": 0.03394600000000002
      },
      {
       "month": "2026-09",
@@ -3093,7 +3100,7 @@
        "Anthropic": 0.9965
       },
       "brier": 0.000012249999999999634,
-      "oursBrier": 0.0027049999999999995
+      "oursBrier": 0.0026495000000000047
      },
      {
       "month": "2026-09",
@@ -3124,7 +3131,7 @@
        "ByteDance": 0.0005
       },
       "brier": 0.13565525000000003,
-      "oursBrier": 0.141429
+      "oursBrier": 0.14348200000000003
      },
      {
       "month": "2026-10",
@@ -3140,7 +3147,7 @@
        "SpaceXAI": 0.0005
       },
       "brier": 0.015285749999999997,
-      "oursBrier": 0.044078499999999986
+      "oursBrier": 0.04434249999999997
      },
      {
       "month": "2026-10",
@@ -3174,9 +3181,9 @@
     "k": 0.5,
     "sigmaFloor": 0,
     "newModelScale": 0.25,
-    "trainBrier": 0.2545100869565218,
-    "testBrier": 0.19408670833333333,
-    "testBrierDefault": 0.21552341666666663,
+    "trainBrier": 0.21846229629629632,
+    "testBrier": 0.19378895833333332,
+    "testBrierDefault": 0.20664562499999997,
     "trainMonths": 12,
     "testMonths": 12
    },
@@ -4467,19 +4474,92 @@
      "brier": 0,
      "logLoss": 0,
      "leaderBrier": 0
+    },
+    {
+     "month": "2026-11",
+     "h": 15,
+     "asOf": "2026-11-11",
+     "actual": "Google",
+     "leader": "Google",
+     "probs": {
+      "Google": 0.8525,
+      "Anthropic": 0.045,
+      "OpenAI": 0.035,
+      "SpaceXAI": 0.0255,
+      "Meta": 0.0175,
+      "Baidu": 0.0125,
+      "Z.ai": 0.006,
+      "Alibaba": 0.0055,
+      "Moonshot": 0.0005
+     },
+     "brier": 0.026185499999999994,
+     "logLoss": 0.15958206982446516,
+     "leaderBrier": 0
+    },
+    {
+     "month": "2026-11",
+     "h": 7,
+     "asOf": "2026-11-22",
+     "actual": "Google",
+     "leader": "Google",
+     "probs": {
+      "Google": 0.9415,
+      "Anthropic": 0.024,
+      "OpenAI": 0.008,
+      "Meta": 0.008,
+      "Baidu": 0.006,
+      "SpaceXAI": 0.0055,
+      "Z.ai": 0.0045,
+      "Moonshot": 0.0025
+     },
+     "brier": 0.004218999999999999,
+     "logLoss": 0.060280930884929945,
+     "leaderBrier": 0
+    },
+    {
+     "month": "2026-11",
+     "h": 3,
+     "asOf": "2026-11-22",
+     "actual": "Google",
+     "leader": "Google",
+     "probs": {
+      "Google": 0.986,
+      "Anthropic": 0.0055,
+      "Baidu": 0.0035,
+      "Moonshot": 0.0025,
+      "SpaceXAI": 0.0015,
+      "OpenAI": 0.0005,
+      "Meta": 0.0005
+     },
+     "brier": 0.00024750000000000027,
+     "logLoss": 0.014098924379501648,
+     "leaderBrier": 0
+    },
+    {
+     "month": "2026-11",
+     "h": 1,
+     "asOf": "2026-11-22",
+     "actual": "Google",
+     "leader": "Google",
+     "probs": {
+      "Google": 1
+     },
+     "brier": 0,
+     "logLoss": 0,
+     "leaderBrier": 0
     }
    ],
-   "n": 71,
-   "brier": 0.2139552535211268,
-   "logLoss": 0.7107728442538789,
-   "hitRate": 0.8873239436619719,
-   "leaderBrier": 0.19718309859154928,
+   "n": 75,
+   "brier": 0.20295300000000005,
+   "logLoss": 0.675984451561524,
+   "hitRate": 0.8933333333333333,
+   "leaderBrier": 0.18666666666666668,
    "calibration": [
     {
      "bin": 0,
-     "n": 361,
-     "meanP": 0.009373961218836553,
-     "freq": 0.013850415512465374
+     "n": 382,
+     "meanP": 0.009434554973821981,
+     "freq": 0.013089005235602094
     },
     {
      "bin": 0.1,
@@ -4507,15 +4587,15 @@
     },
     {
      "bin": 0.8,
-     "n": 9,
-     "meanP": 0.8630555555555556,
-     "freq": 0.8888888888888888
+     "n": 10,
+     "meanP": 0.8620000000000001,
+     "freq": 0.9
     },
     {
      "bin": 0.9,
-     "n": 58,
-     "meanP": 0.9710603448275862,
-     "freq": 0.9137931034482759
+     "n": 61,
+     "meanP": 0.971295081967213,
+     "freq": 0.9180327868852459
     }
    ],
    "market": {

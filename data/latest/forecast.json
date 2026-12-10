@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T17:53:24.445Z",
- "seed": 1796838804,
+ "generated_at": "2026-12-10T07:35:43.824Z",
+ "seed": 1796888143,
  "target": {
   "year": 2026,
   "month": 12
@@ -49,7 +49,7 @@
     "month": 12
    },
    "checkAt": "2026-12-31T17:00:00.000Z",
-   "hoursLeft": 527.1098763888889,
+   "hoursLeft": 513.4044933333333,
    "publishDate": "2026-11-22",
    "leaderboard": [
     {
@@ -220,37 +220,37 @@
    ],
    "sim": {
     "companies": {
-     "Google": 0.7916,
-     "Anthropic": 0.0429,
-     "Baidu": 0.0359,
-     "OpenAI": 0.029,
-     "Z.ai": 0.0187,
-     "SpaceXAI": 0.0118,
-     "": 0.0114,
-     "ByteDance": 0.0114,
-     "Mistral": 0.011,
-     "Meta": 0.0108,
-     "Amazon": 0.0106,
-     "Moonshot": 0.0097,
-     "Alibaba": 0.0031,
-     "Xiaomi": 0.0021
+     "Google": 0.7966,
+     "Anthropic": 0.0454,
+     "Baidu": 0.0362,
+     "OpenAI": 0.0285,
+     "Z.ai": 0.0193,
+     "Amazon": 0.0117,
+     "Meta": 0.0103,
+     "SpaceXAI": 0.0102,
+     "Mistral": 0.0099,
+     "": 0.0099,
+     "ByteDance": 0.0097,
+     "Moonshot": 0.0088,
+     "Alibaba": 0.002,
+     "Xiaomi": 0.0015
     },
     "models": {
      "Gemini 4 Carbon (High)": 0.6797,
-     "Google · model ใหม่": 0.1119,
-     "Anthropic · model ใหม่": 0.0429,
-     "Baidu · model ใหม่": 0.0359,
-     "OpenAI · model ใหม่": 0.029,
-     "Z.ai · model ใหม่": 0.0187,
-     "SpaceXAI · model ใหม่": 0.0118,
-     " · model ใหม่": 0.0114,
-     "ByteDance · model ใหม่": 0.0114,
-     "Mistral · model ใหม่": 0.011,
-     "Meta · model ใหม่": 0.0108,
-     "Amazon · model ใหม่": 0.0106,
-     "Moonshot · model ใหม่": 0.0097,
-     "Alibaba · model ใหม่": 0.0031,
-     "Xiaomi · model ใหม่": 0.0021
+     "Google · model ใหม่": 0.1169,
+     "Anthropic · model ใหม่": 0.0454,
+     "Baidu · model ใหม่": 0.0362,
+     "OpenAI · model ใหม่": 0.0285,
+     "Z.ai · model ใหม่": 0.0193,
+     "Amazon · model ใหม่": 0.0117,
+     "Meta · model ใหม่": 0.0103,
+     "SpaceXAI · model ใหม่": 0.0102,
+     "Mistral · model ใหม่": 0.0099,
+     " · model ใหม่": 0.0099,
+     "ByteDance · model ใหม่": 0.0097,
+     "Moonshot · model ใหม่": 0.0088,
+     "Alibaba · model ใหม่": 0.002,
+     "Xiaomi · model ใหม่": 0.0015
     },
     "n": 10000
    },
@@ -461,9 +461,9 @@
      "stepfun": "StepFun",
      "microsoft": "Microsoft"
     },
-    "hDays": 21.962911516203704,
+    "hDays": 21.39185388888889,
     "n": 10000,
-    "seed": 1796838804,
+    "seed": 1796888143,
     "params": {
      "k": 0.5,
      "sigmaFloor": 0,
@@ -635,10 +635,10 @@
     "lagDays": 1
    },
    "reasons": [
-    "จำลอง 10000 รอบ: Google ได้อันดับ 1 79% · เหลือ 22.0 วันถึงเวลาตัดสิน",
+    "จำลอง 10000 รอบ: Google ได้อันดับ 1 80% · เหลือ 21.4 วันถึงเวลาตัดสิน",
     "Gemini 4 Carbon (High) (Google) นำ Claude Opus 5.5 (High) (Anthropic) อยู่ 24.8 แต้ม — ห่างเกินช่วง CI (±15.2)",
     "ช่วง 14 วันล่าสุด ระยะห่างแทบไม่เปลี่ยน",
-    "โอกาสที่ model ใหม่ (ยังไม่อยู่บน leaderboard) ขึ้นมาเป็นอันดับ 1 รวม 32% — มากสุดคือ Google 11%",
+    "โอกาสที่ model ใหม่ (ยังไม่อยู่บน leaderboard) ขึ้นมาเป็นอันดับ 1 รวม 32% — มากสุดคือ Google 12%",
     "สถิติปีที่ผ่านมา: model ใหม่ที่ติด top 10 ต่อเดือน — Anthropic ~1.2 · Google ~1.1 · Meta ~0.4"
    ],
    "chart": {
@@ -713,7 +713,7 @@
     {
      "id": "freshness",
      "level": "danger",
-     "text": "leaderboard อัปเดตล่าสุด 2026-11-22 (17.7 วันก่อน)"
+     "text": "leaderboard อัปเดตล่าสุด 2026-11-22 (18.3 วันก่อน)"
     },
     {
      "id": "close-race",
@@ -760,7 +760,7 @@
     "month": 12
    },
    "checkAt": "2026-12-31T17:00:00.000Z",
-   "hoursLeft": 527.1098763888889,
+   "hoursLeft": 513.4044933333333,
    "publishDate": "2026-11-22",
    "leaderboard": [
     {
@@ -931,27 +931,27 @@
    ],
    "sim": {
     "companies": {
-     "Google": 0.8188,
-     "Anthropic": 0.0637,
-     "Meta": 0.0248,
-     "OpenAI": 0.0239,
-     "SpaceXAI": 0.0189,
-     "Baidu": 0.0171,
-     "Z.ai": 0.0122,
-     "Moonshot": 0.0121,
-     "Alibaba": 0.0085
+     "Google": 0.8257,
+     "Anthropic": 0.0631,
+     "OpenAI": 0.0245,
+     "Meta": 0.0213,
+     "Baidu": 0.0194,
+     "SpaceXAI": 0.0176,
+     "Z.ai": 0.0104,
+     "Alibaba": 0.0096,
+     "Moonshot": 0.0084
     },
     "models": {
-     "Gemini 4 Carbon (High)": 0.7421,
-     "Google · model ใหม่": 0.0767,
-     "Anthropic · model ใหม่": 0.0637,
-     "Meta · model ใหม่": 0.0248,
-     "OpenAI · model ใหม่": 0.0239,
-     "SpaceXAI · model ใหม่": 0.0189,
-     "Baidu · model ใหม่": 0.0171,
-     "Z.ai · model ใหม่": 0.0122,
-     "Moonshot · model ใหม่": 0.0121,
-     "Alibaba · model ใหม่": 0.0085
+     "Gemini 4 Carbon (High)": 0.7512,
+     "Google · model ใหม่": 0.0745,
+     "Anthropic · model ใหม่": 0.0631,
+     "OpenAI · model ใหม่": 0.0245,
+     "Meta · model ใหม่": 0.0213,
+     "Baidu · model ใหม่": 0.0194,
+     "SpaceXAI · model ใหม่": 0.0176,
+     "Z.ai · model ใหม่": 0.0104,
+     "Alibaba · model ใหม่": 0.0096,
+     "Moonshot · model ใหม่": 0.0084
     },
     "n": 10000
    },
@@ -1386,9 +1386,9 @@
      "stepfun": "StepFun",
      "microsoft": "Microsoft"
     },
-    "hDays": 21.962911516203704,
+    "hDays": 21.39185388888889,
     "n": 10000,
-    "seed": 1796838804,
+    "seed": 1796888143,
     "params": {
      "k": 0.5,
      "sigmaFloor": 0,
@@ -1505,10 +1505,10 @@
     "lagDays": 1
    },
    "reasons": [
-    "จำลอง 10000 รอบ: Google ได้อันดับ 1 82% · เหลือ 22.0 วันถึงเวลาตัดสิน",
+    "จำลอง 10000 รอบ: Google ได้อันดับ 1 83% · เหลือ 21.4 วันถึงเวลาตัดสิน",
     "Gemini 4 Carbon (High) (Google) นำ Muse Wonder (Max) (Meta) อยู่ 14.6 แต้ม — ช่วง CI ยังซ้อนกัน (±15.3) จึงสลับกันได้",
     "ช่วง 14 วันล่าสุด ระยะห่างแทบไม่เปลี่ยน",
-    "โอกาสที่ model ใหม่ (ยังไม่อยู่บน leaderboard) ขึ้นมาเป็นอันดับ 1 รวม 26% — มากสุดคือ Google 8%",
+    "โอกาสที่ model ใหม่ (ยังไม่อยู่บน leaderboard) ขึ้นมาเป็นอันดับ 1 รวม 25% — มากสุดคือ Google 7%",
     "สถิติปีที่ผ่านมา: model ใหม่ที่ติด top 10 ต่อเดือน — Anthropic ~1.4 · Google ~0.8 · Meta ~0.4"
    ],
    "chart": {
@@ -1583,7 +1583,7 @@
     {
      "id": "freshness",
      "level": "danger",
-     "text": "leaderboard อัปเดตล่าสุด 2026-11-22 (17.7 วันก่อน)"
+     "text": "leaderboard อัปเดตล่าสุด 2026-11-22 (18.3 วันก่อน)"
     },
     {
      "id": "close-race",

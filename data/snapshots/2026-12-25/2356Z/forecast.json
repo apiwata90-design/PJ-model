@@ -1,0 +1,1286 @@
+{
+ "generated_at": "2026-12-25T23:56:41.899Z",
+ "seed": 1798243001,
+ "target": {
+  "year": 2026,
+  "month": 12
+ },
+ "targetKey": "2026-12",
+ "checkAt": "2026-12-31T17:00:00.000Z",
+ "status": {
+  "sources": {
+   "arena-off": {
+    "ok": true,
+    "stale": false
+   },
+   "history-off": {
+    "ok": true,
+    "stale": false
+   },
+   "pm-off": {
+    "ok": false,
+    "stale": false,
+    "error": "ไม่พบตลาด off ของ 2026-12",
+    "staleSince": null
+   },
+   "arena-on": {
+    "ok": true,
+    "stale": false
+   },
+   "history-on": {
+    "ok": true,
+    "stale": false
+   },
+   "pm-on": {
+    "ok": false,
+    "stale": false,
+    "error": "ไม่พบตลาด on ของ 2026-12",
+    "staleSince": null
+   }
+  },
+  "stale": true
+ },
+ "markets": {
+  "off": {
+   "key": "off",
+   "label": "Style Control ปิด",
+   "target": {
+    "year": 2026,
+    "month": 12
+   },
+   "checkAt": "2026-12-31T17:00:00.000Z",
+   "hoursLeft": 137.05502805555557,
+   "publishDate": "2026-12-24",
+   "leaderboard": [
+    {
+     "model": "GPT-6.3 Astra (Max)",
+     "org": "openai",
+     "company": "OpenAI",
+     "rating": 1547.5122886028757,
+     "lower": 1537.6058749423662,
+     "upper": 1557.4187022633853,
+     "votes": 5330,
+     "rank": 1,
+     "driftPerDay": 0.26592319285553595
+    },
+    {
+     "model": "Gemini 4 Carbon (High)",
+     "org": "google",
+     "company": "Google",
+     "rating": 1539.1482075370739,
+     "lower": 1532.8392489456155,
+     "upper": 1545.4571661285322,
+     "votes": 14039,
+     "rank": 2,
+     "driftPerDay": 0.11403971348779494
+    },
+    {
+     "model": "Gemini 4 Argon (High)",
+     "org": "google",
+     "company": "Google",
+     "rating": 1531.4599345125707,
+     "lower": 1526.9394448975772,
+     "upper": 1535.9804241275644,
+     "votes": 44244,
+     "rank": 3,
+     "driftPerDay": 0.07114908945540585
+    },
+    {
+     "model": "Gemini 4 Neon (xHigh)",
+     "org": "google",
+     "company": "Google",
+     "rating": 1527.9104023351438,
+     "lower": 1521.636247017905,
+     "upper": 1534.1845576523826,
+     "votes": 16030,
+     "rank": 4,
+     "driftPerDay": 0.7072562079274449
+    },
+    {
+     "model": "Claude Fable 5.1 (Max)",
+     "org": "anthropic",
+     "company": "Anthropic",
+     "rating": 1511.0889248686365,
+     "lower": 1506.14116858931,
+     "upper": 1516.0366811479632,
+     "votes": 27829,
+     "rank": 5,
+     "driftPerDay": 0.11391774544175506
+    },
+    {
+     "model": "Claude Opus 5.5 (High)",
+     "org": "anthropic",
+     "company": "Anthropic",
+     "rating": 1509.9303318667548,
+     "lower": 1504.7243643762442,
+     "upper": 1515.1362993572654,
+     "votes": 25067,
+     "rank": 6,
+     "driftPerDay": -0.1557647867900237
+    },
+    {
+     "model": "Muse Wonder (Max)",
+     "org": "meta",
+     "company": "Meta",
+     "rating": 1506.7041300642525,
+     "lower": 1501.5590375979684,
+     "upper": 1511.8492225305365,
+     "votes": 26825,
+     "rank": 7,
+     "driftPerDay": 0.17898452759406305
+    },
+    {
+     "model": "Gemini 4 Hydrogen (xHigh)",
+     "org": "google",
+     "company": "Google",
+     "rating": 1506.28520334955,
+     "lower": 1500.0629813469982,
+     "upper": 1512.5074253521018,
+     "votes": 15203,
+     "rank": 8,
+     "driftPerDay": -0.04266732051362228
+    },
+    {
+     "model": "Claude Opus 5 (Max)",
+     "org": "anthropic",
+     "company": "Anthropic",
+     "rating": 1506.098716156722,
+     "lower": 1501.4138452137863,
+     "upper": 1510.7835870996578,
+     "votes": 35251,
+     "rank": 9,
+     "driftPerDay": -0.023142983998097947
+    },
+    {
+     "model": "Gemini Helium (xHigh)",
+     "org": "google",
+     "company": "Google",
+     "rating": 1503.9163227659235,
+     "lower": 1494.3684914781445,
+     "upper": 1513.4641540537025,
+     "votes": 5512,
+     "rank": 10,
+     "driftPerDay": 0.15435701816195282
+    },
+    {
+     "model": "Claude Opus 5 (High)",
+     "org": "anthropic",
+     "company": "Anthropic",
+     "rating": 1502.2732294423604,
+     "lower": 1498.6629979831068,
+     "upper": 1505.883460901614,
+     "votes": 72670,
+     "rank": 11,
+     "driftPerDay": 0.0007639796693570976
+    },
+    {
+     "model": "Claude Opus 4.6 (High)",
+     "org": "anthropic",
+     "company": "Anthropic",
+     "rating": 1501.544727447411,
+     "lower": 1498.3090543328522,
+     "upper": 1504.78040056197,
+     "votes": 83631,
+     "rank": 12,
+     "driftPerDay": 0.0003840181062278808
+    },
+    {
+     "model": "Gemini 3.8 Flash (High)",
+     "org": "google",
+     "company": "Google",
+     "rating": 1501.0107780766723,
+     "lower": 1497.5124134012349,
+     "upper": 1504.5091427521097,
+     "votes": 126343,
+     "rank": 13,
+     "driftPerDay": 0.2136359254493738
+    },
+    {
+     "model": "Claude Opus 4.6",
+     "org": "anthropic",
+     "company": "Anthropic",
+     "rating": 1496.5305465330277,
+     "lower": 1493.3683791324688,
+     "upper": 1499.6927139335867,
+     "votes": 88422,
+     "rank": 14,
+     "driftPerDay": -0.01163105854491867
+    },
+    {
+     "model": "MiMo-V2.6-Pro",
+     "org": "xiaomi",
+     "company": "Xiaomi",
+     "rating": 1492.3803466174772,
+     "lower": 1482.9224894593108,
+     "upper": 1501.8382037756437,
+     "votes": 4021,
+     "rank": 15,
+     "driftPerDay": 0.05359037831964189
+    }
+   ],
+   "sim": {
+    "companies": {
+     "OpenAI": 0.939,
+     "Google": 0.0266,
+     "Baidu": 0.0084,
+     "Anthropic": 0.006,
+     "Z.ai": 0.0049,
+     "SpaceXAI": 0.0031,
+     "Moonshot": 0.0029,
+     "Meta": 0.0024,
+     "Amazon": 0.0024,
+     "": 0.0022,
+     "ByteDance": 0.0013,
+     "Alibaba": 0.0006,
+     "Xiaomi": 0.0002
+    },
+    "models": {
+     "GPT-6.3 Astra (Max)": 0.9296,
+     "Google · model ใหม่": 0.0266,
+     "OpenAI · model ใหม่": 0.0094,
+     "Baidu · model ใหม่": 0.0084,
+     "Anthropic · model ใหม่": 0.006,
+     "Z.ai · model ใหม่": 0.0049,
+     "SpaceXAI · model ใหม่": 0.0031,
+     "Moonshot · model ใหม่": 0.0029,
+     "Meta · model ใหม่": 0.0024,
+     "Amazon · model ใหม่": 0.0024,
+     " · model ใหม่": 0.0022,
+     "ByteDance · model ใหม่": 0.0013,
+     "Alibaba · model ใหม่": 0.0006,
+     "Xiaomi · model ใหม่": 0.0002
+    },
+    "n": 10000
+   },
+   "simInputs": {
+    "models": [
+     {
+      "name": "GPT-6.3 Astra (Max)",
+      "org": "openai",
+      "rating": 1547.5122886028757,
+      "variance": 25.54681338361875,
+      "drift": 0.26592319285553595
+     },
+     {
+      "name": "Gemini 4 Carbon (High)",
+      "org": "google",
+      "rating": 1539.1482075370739,
+      "variance": 10.361417463156325,
+      "drift": 0.11403971348779494
+     },
+     {
+      "name": "Gemini 4 Argon (High)",
+      "org": "google",
+      "rating": 1531.4599345125707,
+      "variance": 5.319548461428712,
+      "drift": 0.07114908945540585
+     },
+     {
+      "name": "Gemini 4 Neon (xHigh)",
+      "org": "google",
+      "rating": 1527.9104023351438,
+      "variance": 10.247415573681412,
+      "drift": 0.7072562079274449
+     },
+     {
+      "name": "Claude Fable 5.1 (Max)",
+      "org": "anthropic",
+      "rating": 1511.0889248686365,
+      "variance": 6.3726551141820025,
+      "drift": 0.11391774544175506
+     },
+     {
+      "name": "Claude Opus 5.5 (High)",
+      "org": "anthropic",
+      "rating": 1509.9303318667548,
+      "variance": 7.055157630807632,
+      "drift": -0.1557647867900237
+     },
+     {
+      "name": "Muse Wonder (Max)",
+      "org": "meta",
+      "rating": 1506.7041300642525,
+      "variance": 6.891125929557261,
+      "drift": 0.17898452759406305
+     },
+     {
+      "name": "Gemini 4 Hydrogen (xHigh)",
+      "org": "google",
+      "rating": 1506.28520334955,
+      "variance": 10.078474989885327,
+      "drift": -0.04266732051362228
+     },
+     {
+      "name": "Claude Opus 5 (Max)",
+      "org": "anthropic",
+      "rating": 1506.098716156722,
+      "variance": 5.713458552185636,
+      "drift": -0.023142983998097947
+     },
+     {
+      "name": "Gemini Helium (xHigh)",
+      "org": "google",
+      "rating": 1503.9163227659235,
+      "variance": 23.73084980341352,
+      "drift": 0.15435701816195282
+     },
+     {
+      "name": "Claude Opus 5 (High)",
+      "org": "anthropic",
+      "rating": 1502.2732294423604,
+      "variance": 3.3929222719168255,
+      "drift": 0.0007639796693570976
+     },
+     {
+      "name": "Claude Opus 4.6 (High)",
+      "org": "anthropic",
+      "rating": 1501.544727447411,
+      "variance": 2.7254178667437214,
+      "drift": 0.0003840181062278808
+     },
+     {
+      "name": "Gemini 3.8 Flash (High)",
+      "org": "google",
+      "rating": 1501.0107780766723,
+      "variance": 3.1859134702728267,
+      "drift": 0.2136359254493738
+     },
+     {
+      "name": "Claude Opus 4.6",
+      "org": "anthropic",
+      "rating": 1496.5305465330277,
+      "variance": 2.6029961886591533,
+      "drift": -0.01163105854491867
+     },
+     {
+      "name": "MiMo-V2.6-Pro",
+      "org": "xiaomi",
+      "rating": 1492.3803466174772,
+      "variance": 23.285701135830116,
+      "drift": 0.05359037831964189
+     },
+     {
+      "name": "Muse Spark 1.3 (Max)",
+      "org": "meta",
+      "rating": 1492.0803286753574,
+      "variance": 5.172590950287513,
+      "drift": 0.00509379864996407
+     },
+     {
+      "name": "Claude Fable 5 (High)",
+      "org": "anthropic",
+      "rating": 1491.7391050403703,
+      "variance": 4.55527735548143,
+      "drift": 0.018078184860504127
+     },
+     {
+      "name": "Claude Opus 4.7 (High)",
+      "org": "anthropic",
+      "rating": 1489.9360384891465,
+      "variance": 3.6682882788932747,
+      "drift": 0.015902729685085097
+     },
+     {
+      "name": "Gemini 3.7 Flash (High)",
+      "org": "google",
+      "rating": 1489.9255951172906,
+      "variance": 5.710670883128044,
+      "drift": 0.026686308653526995
+     }
+    ],
+    "companyMap": {
+     "google": "Google",
+     "anthropic": "Anthropic",
+     "openai": "OpenAI",
+     "meta": "Meta",
+     "xai": "SpaceXAI",
+     "deepseek": "DeepSeek",
+     "deepseek ai": "DeepSeek",
+     "alibaba": "Alibaba",
+     "qwen": "Alibaba",
+     "moonshot": "Moonshot",
+     "moonshot ai": "Moonshot",
+     "z.ai": "Z.ai",
+     "zai": "Z.ai",
+     "zhipu": "Z.ai",
+     "zhipu ai": "Z.ai",
+     "baidu": "Baidu",
+     "xiaomi": "Xiaomi",
+     "amazon": "Amazon",
+     "bytedance": "ByteDance",
+     "nvidia": "Nvidia",
+     "thinking machines": "Thinky",
+     "minimax": "MiniMax",
+     "mistral": "Mistral",
+     "meituan": "Meituan",
+     "tencent": "Tencent",
+     "stepfun": "StepFun",
+     "microsoft": "Microsoft"
+    },
+    "hDays": 5.710626168981482,
+    "n": 10000,
+    "seed": 1798243001,
+    "params": {
+     "k": 0.5,
+     "sigmaFloor": 0,
+     "driftShrink": 0.5,
+     "newModelScale": 0.25,
+     "window": 60
+    },
+    "newModel": {
+     "OpenAI": {
+      "lambdaPerDay": 0.011508904109589041,
+      "best": 1547.5122886028757
+     },
+     "Google": {
+      "lambdaPerDay": 0.041645890410958904,
+      "best": 1539.1482075370739
+     },
+     "Anthropic": {
+      "lambdaPerDay": 0.03342671232876712,
+      "best": 1511.0889248686365
+     },
+     "Meta": {
+      "lambdaPerDay": 0.0142486301369863,
+      "best": 1506.7041300642525
+     },
+     "Xiaomi": {
+      "lambdaPerDay": 0.0032897260273972604,
+      "best": 1492.3803466174772
+     },
+     "Alibaba": {
+      "lambdaPerDay": 0.00876917808219178,
+      "best": 1486.9403545601244
+     },
+     "Baidu": {
+      "lambdaPerDay": 0.00876917808219178,
+      "best": null
+     },
+     "Moonshot": {
+      "lambdaPerDay": 0.0032897260273972604,
+      "best": null
+     },
+     "Z.ai": {
+      "lambdaPerDay": 0.006029452054794521,
+      "best": null
+     },
+     "ByteDance": {
+      "lambdaPerDay": 0.0032897260273972604,
+      "best": null
+     },
+     "SpaceXAI": {
+      "lambdaPerDay": 0.0032897260273972604,
+      "best": null
+     },
+     "Amazon": {
+      "lambdaPerDay": 0.0032897260273972604,
+      "best": null
+     },
+     "": {
+      "lambdaPerDay": 0.0032897260273972604,
+      "best": null
+     }
+    },
+    "debutDeltas": [
+     24.132790960255534,
+     37.0827937760464,
+     38.781975873740976,
+     37.32555094535792,
+     49.584446073665504,
+     31.259361611128725,
+     54.94595426868909,
+     -41.87341901366335,
+     -47.78669870851627,
+     -15.620230129694392,
+     -20.573655305319107,
+     29.597723479555725,
+     123.87097028148901,
+     58.29607455294217,
+     -18.293352413423918,
+     9.662289713365226,
+     10.347304622862339,
+     11.542701463738695,
+     -43.52442528461529,
+     -56.0243265786296,
+     42.83139645795836,
+     48.42430494239443,
+     37.76519218372505,
+     25.378424463536703,
+     14.209338037831458,
+     100.33169476610237,
+     43.11113847859178,
+     17.964283916108116,
+     40.52335030925201,
+     22.53131623457125,
+     67.91199607546832,
+     32.030481418535146,
+     62.73696603296048,
+     -13.663585724468248,
+     55.69977894365434,
+     -5.0475260376015285,
+     18.16583839596592,
+     -8.404904247590594,
+     16.502149714106054,
+     10.516716036139542,
+     29.118307233019777,
+     31.24742302113009,
+     19.856069327553996,
+     13.091327693789026,
+     14.606188044827832,
+     17.55623211481702,
+     7.382988208075858,
+     3.8478340250783276,
+     -15.599141144048644,
+     23.285557198316383,
+     15.01112530679984,
+     -33.63439962336065,
+     17.869006850940195,
+     57.55035214157874,
+     15.519992701938918,
+     50.106092797605925,
+     21.589603504183515,
+     23.496811543576314,
+     19.389106589303537,
+     24.832250150562913,
+     8.944300939851473,
+     27.327593528917532,
+     21.62651994830503,
+     12.550027150858341,
+     18.824093135301837,
+     26.57397919100913,
+     -9.40099797285211,
+     -14.678521286575005,
+     1.6308412884163772,
+     20.77074512165541,
+     -0.5158246742541905,
+     4.568386914324265,
+     3.2400483239350706,
+     -3.836147107124816,
+     -2.2692118662484972,
+     5.339143292195331,
+     -5.568016932287719,
+     0.9379088021621556,
+     3.4850678089801477,
+     5.597863322918329,
+     20.96418891254143,
+     10.248604314463364,
+     -4.265970447049767,
+     -16.821824779989356,
+     8.979487399012669,
+     8.734191650078856,
+     4.130524929441208,
+     0.4348009996140263,
+     10.210372612083347,
+     -16.40162304455066,
+     15.650042074283874,
+     38.73734774800391,
+     14.30201451140374,
+     14.31549342380822,
+     -36.15423439763617,
+     -8.697798768315351,
+     62.616238836459615,
+     -17.533742783122534,
+     -32.041773320950824,
+     -35.61784814694033
+    ],
+    "deltaSource": "history",
+    "overrides": {},
+    "lagDays": 1
+   },
+   "reasons": [
+    "จำลอง 10000 รอบ: OpenAI ได้อันดับ 1 94% · เหลือ 5.7 วันถึงเวลาตัดสิน",
+    "GPT-6.3 Astra (Max) (OpenAI) นำ Gemini 4 Carbon (High) (Google) อยู่ 8.4 แต้ม — ช่วง CI ยังซ้อนกัน (±16.2) จึงสลับกันได้",
+    "ช่วง 14 วันล่าสุด ระยะห่างกว้างขึ้น ~1.1 แต้ม/สัปดาห์",
+    "โอกาสที่ model ใหม่ (ยังไม่อยู่บน leaderboard) ขึ้นมาเป็นอันดับ 1 รวม 7% — มากสุดคือ Google 3%",
+    "สถิติปีที่ผ่านมา: model ใหม่ที่ติด top 10 ต่อเดือน — Google ~1.2 · Anthropic ~1.0 · Meta ~0.4"
+   ],
+   "chart": {
+    "dates": [
+     "2026-12-15",
+     "2026-12-18",
+     "2026-12-20",
+     "2026-12-23",
+     "2026-12-24"
+    ],
+    "series": {
+     "GPT-6.3 Astra (Max)": [
+      1545.989999654918,
+      1545.2478133731245,
+      1547.456451595716,
+      1548.2521076745115,
+      1547.5122886028757
+     ],
+     "Gemini 4 Carbon (High)": [
+      1538.3912719852137,
+      1537.3505517145636,
+      1538.6930577853627,
+      1538.7409259117471,
+      1539.1482075370739
+     ],
+     "Gemini 4 Argon (High)": [
+      1530.9224015076377,
+      1530.9041021840017,
+      1531.2355509568765,
+      1531.4741748955003,
+      1531.4599345125707
+     ],
+     "Gemini 4 Neon (xHigh)": [
+      1521.3396228347772,
+      1523.5120610088952,
+      1524.1264588842605,
+      1526.7574873597277,
+      1527.9104023351438
+     ],
+     "Claude Fable 5.1 (Max)": [
+      1509.935520869333,
+      1510.6728545653655,
+      1511.0999295747567,
+      1510.9397240855683,
+      1511.0889248686365
+     ]
+    }
+   },
+   "market": {
+    "found": false
+   },
+   "edges": {},
+   "risks": [
+    {
+     "id": "freshness",
+     "level": "ok",
+     "text": "leaderboard อัปเดตล่าสุด 2026-12-24 (2.0 วันก่อน)"
+    },
+    {
+     "id": "close-race",
+     "level": "warn",
+     "text": "สูสี: GPT-6.3 Astra (Max) นำ Gemini 4 Carbon (High) แค่ 8.4 แต้ม และช่วง CI ซ้อนกัน สลับอันดับได้"
+    },
+    {
+     "id": "low-votes",
+     "level": "ok",
+     "text": "จำนวน vote ของอันดับ 1 มากพอ"
+    },
+    {
+     "id": "autoeval",
+     "level": "warn",
+     "text": "dataset ไม่มีข้อมูล AutoEval — ช่วง 48 ชม. สุดท้ายให้เช็คป้าย AutoEval บน arena.ai เอง"
+    },
+    {
+     "id": "preliminary",
+     "level": "warn",
+     "text": "Gemini 4 Argon (High) ติดป้าย Preliminary — ยังนับในการตัดสิน (กติกาตัดแค่ AutoEval) แต่คะแนนยังขยับได้ หรืออาจถูกถอด/เปลี่ยนป้ายก่อนตัดสิน"
+    },
+    {
+     "id": "dataset-lag",
+     "level": "ok",
+     "text": "ยังไม่เข้าช่วง 48 ชม. สุดท้าย"
+    },
+    {
+     "id": "unknown-org",
+     "level": "ok",
+     "text": "บริษัทใน top 10 จับคู่กับตลาดได้ครบ"
+    },
+    {
+     "id": "market-missing",
+     "level": "danger",
+     "text": "ไม่พบตลาด Polymarket ของเดือนนี้ — แสดงผลทายได้ แต่คำนวณ edge ไม่ได้"
+    }
+   ]
+  },
+  "on": {
+   "key": "on",
+   "label": "Style Control เปิด",
+   "target": {
+    "year": 2026,
+    "month": 12
+   },
+   "checkAt": "2026-12-31T17:00:00.000Z",
+   "hoursLeft": 137.05502805555557,
+   "publishDate": "2026-12-24",
+   "leaderboard": [
+    {
+     "model": "GPT-6.3 Astra (Max)",
+     "org": "openai",
+     "company": "OpenAI",
+     "rating": 1551.563928533007,
+     "lower": 1541.621856054706,
+     "upper": 1561.506001011308,
+     "votes": 5330,
+     "rank": 1,
+     "driftPerDay": 0.3229240786093349
+    },
+    {
+     "model": "Gemini 4 Carbon (High)",
+     "org": "google",
+     "company": "Google",
+     "rating": 1528.6040757822723,
+     "lower": 1522.2696389653183,
+     "upper": 1534.9385125992264,
+     "votes": 14039,
+     "rank": 2,
+     "driftPerDay": 0.09507364771805744
+    },
+    {
+     "model": "Gemini 4 Argon (High)",
+     "org": "google",
+     "company": "Google",
+     "rating": 1523.1328691707026,
+     "lower": 1518.5831898247523,
+     "upper": 1527.682548516653,
+     "votes": 44244,
+     "rank": 3,
+     "driftPerDay": 0.060915151739032405
+    },
+    {
+     "model": "Gemini 4 Neon (xHigh)",
+     "org": "google",
+     "company": "Google",
+     "rating": 1517.8372472956826,
+     "lower": 1511.5370976354443,
+     "upper": 1524.137396955921,
+     "votes": 16030,
+     "rank": 4,
+     "driftPerDay": 0.6910889507650685
+    },
+    {
+     "model": "Muse Wonder (Max)",
+     "org": "meta",
+     "company": "Meta",
+     "rating": 1514.7963102120937,
+     "lower": 1509.6278764458066,
+     "upper": 1519.9647439783805,
+     "votes": 26825,
+     "rank": 5,
+     "driftPerDay": 0.15779723898778972
+    },
+    {
+     "model": "Claude Fable 5.2 (Max)",
+     "org": "anthropic",
+     "company": "Anthropic",
+     "rating": 1505.2851623440074,
+     "lower": 1498.3376859425587,
+     "upper": 1512.2326387454561,
+     "votes": 11116,
+     "rank": 6,
+     "driftPerDay": -0.16962008669394504
+    },
+    {
+     "model": "Claude Fable 5 (High)",
+     "org": "anthropic",
+     "company": "Anthropic",
+     "rating": 1504.0061722427815,
+     "lower": 1499.8286740524725,
+     "upper": 1508.1836704330906,
+     "votes": 44919,
+     "rank": 7,
+     "driftPerDay": 0.008127400745214194
+    },
+    {
+     "model": "Claude Opus 4.6 (High)",
+     "org": "anthropic",
+     "company": "Anthropic",
+     "rating": 1502.8132876520197,
+     "lower": 1499.5562429521271,
+     "upper": 1506.0703323519122,
+     "votes": 83631,
+     "rank": 8,
+     "driftPerDay": -0.0055520633728115675
+    },
+    {
+     "model": "Claude Opus 5.5 (High)",
+     "org": "anthropic",
+     "company": "Anthropic",
+     "rating": 1502.7928343872024,
+     "lower": 1497.5876092574608,
+     "upper": 1507.9980595169443,
+     "votes": 25067,
+     "rank": 9,
+     "driftPerDay": -0.1807427928065366
+    },
+    {
+     "model": "Claude Fable 5.1 (Max)",
+     "org": "anthropic",
+     "company": "Anthropic",
+     "rating": 1501.3149497824359,
+     "lower": 1496.3502661936013,
+     "upper": 1506.2796333712706,
+     "votes": 27829,
+     "rank": 10,
+     "driftPerDay": 0.10145083672182409
+    },
+    {
+     "model": "Claude Opus 4.7 (High)",
+     "org": "anthropic",
+     "company": "Anthropic",
+     "rating": 1501.2110632368012,
+     "lower": 1497.4379913813507,
+     "upper": 1504.9841350922518,
+     "votes": 63679,
+     "rank": 11,
+     "driftPerDay": 0.009149659353890153
+    },
+    {
+     "model": "Gemini 3.8 Flash (High)",
+     "org": "google",
+     "company": "Google",
+     "rating": 1497.644744927511,
+     "lower": 1494.1381201528523,
+     "upper": 1501.15136970217,
+     "votes": 126343,
+     "rank": 12,
+     "driftPerDay": 0.18486529485106631
+    },
+    {
+     "model": "Muse Spark 1.3 (Max)",
+     "org": "meta",
+     "company": "Meta",
+     "rating": 1497.0425249098566,
+     "lower": 1492.5641982469256,
+     "upper": 1501.5208515727877,
+     "votes": 40757,
+     "rank": 13,
+     "driftPerDay": -0.012042967846148847
+    },
+    {
+     "model": "Gemini Helium (xHigh)",
+     "org": "google",
+     "company": "Google",
+     "rating": 1496.699817056426,
+     "lower": 1487.1326838586135,
+     "upper": 1506.2669502542385,
+     "votes": 5512,
+     "rank": 14,
+     "driftPerDay": 0.16419709784961245
+    },
+    {
+     "model": "Claude Opus 4.6",
+     "org": "anthropic",
+     "company": "Anthropic",
+     "rating": 1496.2381326958537,
+     "lower": 1493.0545925606625,
+     "upper": 1499.4216728310448,
+     "votes": 88422,
+     "rank": 15,
+     "driftPerDay": -0.014546722250197828
+    }
+   ],
+   "sim": {
+    "companies": {
+     "OpenAI": 0.971,
+     "Google": 0.0093,
+     "SpaceXAI": 0.0039,
+     "Z.ai": 0.0031,
+     "Alibaba": 0.0031,
+     "Anthropic": 0.003,
+     "Moonshot": 0.0024,
+     "Baidu": 0.0022,
+     "Meta": 0.002
+    },
+    "models": {
+     "GPT-6.3 Astra (Max)": 0.9605,
+     "OpenAI · model ใหม่": 0.0105,
+     "Google · model ใหม่": 0.0093,
+     "SpaceXAI · model ใหม่": 0.0039,
+     "Z.ai · model ใหม่": 0.0031,
+     "Alibaba · model ใหม่": 0.0031,
+     "Anthropic · model ใหม่": 0.003,
+     "Moonshot · model ใหม่": 0.0024,
+     "Baidu · model ใหม่": 0.0022,
+     "Meta · model ใหม่": 0.002
+    },
+    "n": 10000
+   },
+   "simInputs": {
+    "models": [
+     {
+      "name": "GPT-6.3 Astra (Max)",
+      "org": "openai",
+      "rating": 1551.563928533007,
+      "variance": 25.731059417143374,
+      "drift": 0.3229240786093349
+     },
+     {
+      "name": "Gemini 4 Carbon (High)",
+      "org": "google",
+      "rating": 1528.6040757822723,
+      "variance": 10.445273959941058,
+      "drift": 0.09507364771805744
+     },
+     {
+      "name": "Gemini 4 Argon (High)",
+      "org": "google",
+      "rating": 1523.1328691707026,
+      "variance": 5.388469099149781,
+      "drift": 0.060915151739032405
+     },
+     {
+      "name": "Gemini 4 Neon (xHigh)",
+      "org": "google",
+      "rating": 1517.8372472956826,
+      "variance": 10.332503247875273,
+      "drift": 0.6910889507650685
+     },
+     {
+      "name": "Muse Wonder (Max)",
+      "org": "meta",
+      "rating": 1514.7963102120937,
+      "variance": 6.953792515643602,
+      "drift": 0.15779723898778972
+     },
+     {
+      "name": "Claude Fable 5.2 (Max)",
+      "org": "anthropic",
+      "rating": 1505.2851623440074,
+      "variance": 12.564869389896113,
+      "drift": -0.16962008669394504
+     },
+     {
+      "name": "Claude Fable 5 (High)",
+      "org": "anthropic",
+      "rating": 1504.0061722427815,
+      "variance": 4.5429332825394555,
+      "drift": 0.008127400745214194
+     },
+     {
+      "name": "Claude Opus 4.6 (High)",
+      "org": "anthropic",
+      "rating": 1502.8132876520197,
+      "variance": 2.761539475563162,
+      "drift": -0.0055520633728115675
+     },
+     {
+      "name": "Claude Opus 5.5 (High)",
+      "org": "anthropic",
+      "rating": 1502.7928343872024,
+      "variance": 7.053145670945568,
+      "drift": -0.1807427928065366
+     },
+     {
+      "name": "Claude Fable 5.1 (Max)",
+      "org": "anthropic",
+      "rating": 1501.3149497824359,
+      "variance": 6.416334077164508,
+      "drift": 0.10145083672182409
+     },
+     {
+      "name": "Claude Opus 4.7 (High)",
+      "org": "anthropic",
+      "rating": 1501.2110632368012,
+      "variance": 3.7059023383779395,
+      "drift": 0.009149659353890153
+     },
+     {
+      "name": "Gemini 3.8 Flash (High)",
+      "org": "google",
+      "rating": 1497.644744927511,
+      "variance": 3.2009759532004507,
+      "drift": 0.18486529485106631
+     },
+     {
+      "name": "Muse Spark 1.3 (Max)",
+      "org": "meta",
+      "rating": 1497.0425249098566,
+      "variance": 5.220779562149631,
+      "drift": -0.012042967846148847
+     },
+     {
+      "name": "Gemini Helium (xHigh)",
+      "org": "google",
+      "rating": 1496.699817056426,
+      "variance": 23.826895431393925,
+      "drift": 0.16419709784961245
+     },
+     {
+      "name": "Claude Opus 4.6",
+      "org": "anthropic",
+      "rating": 1496.2381326958537,
+      "variance": 2.638301818511191,
+      "drift": -0.014546722250197828
+     },
+     {
+      "name": "Gemini 4 Hydrogen (xHigh)",
+      "org": "google",
+      "rating": 1495.4530217261517,
+      "variance": 10.181301222089582,
+      "drift": 0.07821945646481641
+     },
+     {
+      "name": "Claude Opus 4.7",
+      "org": "anthropic",
+      "rating": 1493.895129042113,
+      "variance": 3.713090633603741,
+      "drift": 0.003889602614397821
+     },
+     {
+      "name": "Muse Spark 1.2 (xHigh)",
+      "org": "meta",
+      "rating": 1493.834622425183,
+      "variance": 6.641604361664564,
+      "drift": -0.016392845366369698
+     },
+     {
+      "name": "Claude Opus 5.6 (Medium)",
+      "org": "anthropic",
+      "rating": 1493.823408513992,
+      "variance": 35.29382855722863,
+      "drift": 0
+     },
+     {
+      "name": "Claude Sonnet 5.6 (Medium)",
+      "org": "anthropic",
+      "rating": 1492.448271039707,
+      "variance": 35.8522829240305,
+      "drift": 0
+     }
+    ],
+    "companyMap": {
+     "google": "Google",
+     "anthropic": "Anthropic",
+     "openai": "OpenAI",
+     "meta": "Meta",
+     "xai": "SpaceXAI",
+     "deepseek": "DeepSeek",
+     "deepseek ai": "DeepSeek",
+     "alibaba": "Alibaba",
+     "qwen": "Alibaba",
+     "moonshot": "Moonshot",
+     "moonshot ai": "Moonshot",
+     "z.ai": "Z.ai",
+     "zai": "Z.ai",
+     "zhipu": "Z.ai",
+     "zhipu ai": "Z.ai",
+     "baidu": "Baidu",
+     "xiaomi": "Xiaomi",
+     "amazon": "Amazon",
+     "bytedance": "ByteDance",
+     "nvidia": "Nvidia",
+     "thinking machines": "Thinky",
+     "minimax": "MiniMax",
+     "mistral": "Mistral",
+     "meituan": "Meituan",
+     "tencent": "Tencent",
+     "stepfun": "StepFun",
+     "microsoft": "Microsoft"
+    },
+    "hDays": 5.710626168981482,
+    "n": 10000,
+    "seed": 1798243001,
+    "params": {
+     "k": 0.5,
+     "sigmaFloor": 0,
+     "driftShrink": 0.5,
+     "newModelScale": 0.25,
+     "window": 60
+    },
+    "newModel": {
+     "OpenAI": {
+      "lambdaPerDay": 0.011508904109589041,
+      "best": 1551.563928533007
+     },
+     "Google": {
+      "lambdaPerDay": 0.02520753424657534,
+      "best": 1528.6040757822723
+     },
+     "Meta": {
+      "lambdaPerDay": 0.0142486301369863,
+      "best": 1514.7963102120937
+     },
+     "Anthropic": {
+      "lambdaPerDay": 0.041645890410958904,
+      "best": 1505.2851623440074
+     },
+     "Baidu": {
+      "lambdaPerDay": 0.0032897260273972604,
+      "best": null
+     },
+     "Z.ai": {
+      "lambdaPerDay": 0.0032897260273972604,
+      "best": null
+     },
+     "SpaceXAI": {
+      "lambdaPerDay": 0.006029452054794521,
+      "best": null
+     },
+     "Moonshot": {
+      "lambdaPerDay": 0.0032897260273972604,
+      "best": null
+     },
+     "Alibaba": {
+      "lambdaPerDay": 0.0032897260273972604,
+      "best": null
+     }
+    },
+    "debutDeltas": [
+     42.791678415021124,
+     19.40286204257154,
+     16.64902652637852,
+     79.9545099811221,
+     30.858363339374137,
+     24.75112492274252,
+     1.9220503332280714,
+     34.73509382583211,
+     35.80614099325862,
+     27.640252322687274,
+     30.06185055134938,
+     42.61344683358129,
+     -10.650972941702776,
+     -53.92408037762016,
+     8.850353531417795,
+     4.599256508623284,
+     -8.95641489071113,
+     4.147473117073105,
+     48.594316765643725,
+     63.95787024090441,
+     45.088435490430356,
+     -0.6829007523426753,
+     12.09970610017308,
+     17.50512395847727,
+     11.573719675480106,
+     -13.953675216065221,
+     17.423366752709626,
+     -25.59607121802037,
+     8.196703317972606,
+     35.6686708335244,
+     12.827249434277292,
+     28.360107447326072,
+     26.12951927168274,
+     43.13381770023739,
+     20.99590100790374,
+     -13.89590038613892,
+     26.042475465627604,
+     2.191084748342746,
+     -3.86782388301458,
+     7.4746629780158855,
+     -8.030505538250509,
+     -15.41494680260007,
+     -19.43317256442856,
+     6.726571370448937,
+     2.122978913772158,
+     5.034886256622485,
+     11.485977438552936,
+     -12.421473041046283,
+     -13.409574614349367,
+     19.82026156330312,
+     8.087924812639358,
+     -1.6508675732181928,
+     -4.132680890206757,
+     3.953432316973931,
+     -3.191283625866845,
+     3.2754805180338735,
+     -6.225863704594531,
+     2.8711037528212273,
+     -1.8676283977988533,
+     32.4486549726048,
+     18.485857666463517,
+     10.33497068740462,
+     -7.716933341098866,
+     -3.9689700795202043,
+     59.75636232347256,
+     -15.159487893052074
+    ],
+    "deltaSource": "history",
+    "overrides": {},
+    "lagDays": 1
+   },
+   "reasons": [
+    "จำลอง 10000 รอบ: OpenAI ได้อันดับ 1 97% · เหลือ 5.7 วันถึงเวลาตัดสิน",
+    "GPT-6.3 Astra (Max) (OpenAI) นำ Gemini 4 Carbon (High) (Google) อยู่ 23.0 แต้ม — ห่างเกินช่วง CI (±16.3)",
+    "ช่วง 14 วันล่าสุด ระยะห่างกว้างขึ้น ~1.6 แต้ม/สัปดาห์",
+    "โอกาสที่ model ใหม่ (ยังไม่อยู่บน leaderboard) ขึ้นมาเป็นอันดับ 1 รวม 4% — มากสุดคือ OpenAI 1%",
+    "สถิติปีที่ผ่านมา: model ใหม่ที่ติด top 10 ต่อเดือน — Anthropic ~1.2 · Google ~0.8 · Meta ~0.4"
+   ],
+   "chart": {
+    "dates": [
+     "2026-12-15",
+     "2026-12-18",
+     "2026-12-20",
+     "2026-12-23",
+     "2026-12-24"
+    ],
+    "series": {
+     "GPT-6.3 Astra (Max)": [
+      1549.191310668476,
+      1549.6385769546907,
+      1551.5404968490843,
+      1552.138631121546,
+      1551.563928533007
+     ],
+     "Gemini 4 Carbon (High)": [
+      1528.0148237395456,
+      1527.0120506041255,
+      1528.3065701988717,
+      1528.271964584555,
+      1528.6040757822723
+     ],
+     "Gemini 4 Argon (High)": [
+      1522.699053841587,
+      1522.6635154199782,
+      1523.0230609829914,
+      1523.1934138529964,
+      1523.1328691707026
+     ],
+     "Gemini 4 Neon (xHigh)": [
+      1511.384448367059,
+      1513.529972170439,
+      1514.028857164889,
+      1516.650666778252,
+      1517.8372472956826
+     ],
+     "Muse Wonder (Max)": [
+      1512.8234792628473,
+      1513.1599390656163,
+      1513.8151172197722,
+      1513.257694834145,
+      1514.7963102120937
+     ]
+    }
+   },
+   "market": {
+    "found": false
+   },
+   "edges": {},
+   "risks": [
+    {
+     "id": "freshness",
+     "level": "ok",
+     "text": "leaderboard อัปเดตล่าสุด 2026-12-24 (2.0 วันก่อน)"
+    },
+    {
+     "id": "close-race",
+     "level": "ok",
+     "text": "GPT-6.3 Astra (Max) นำบริษัทอื่น 23.0 แต้ม เกินช่วง CI"
+    },
+    {
+     "id": "low-votes",
+     "level": "ok",
+     "text": "จำนวน vote ของอันดับ 1 มากพอ"
+    },
+    {
+     "id": "autoeval",
+     "level": "warn",
+     "text": "dataset ไม่มีข้อมูล AutoEval — ช่วง 48 ชม. สุดท้ายให้เช็คป้าย AutoEval บน arena.ai เอง"
+    },
+    {
+     "id": "preliminary",
+     "level": "warn",
+     "text": "Gemini 4 Argon (High) ติดป้าย Preliminary — ยังนับในการตัดสิน (กติกาตัดแค่ AutoEval) แต่คะแนนยังขยับได้ หรืออาจถูกถอด/เปลี่ยนป้ายก่อนตัดสิน"
+    },
+    {
+     "id": "dataset-lag",
+     "level": "ok",
+     "text": "ยังไม่เข้าช่วง 48 ชม. สุดท้าย"
+    },
+    {
+     "id": "unknown-org",
+     "level": "ok",
+     "text": "บริษัทใน top 10 จับคู่กับตลาดได้ครบ"
+    },
+    {
+     "id": "market-missing",
+     "level": "danger",
+     "text": "ไม่พบตลาด Polymarket ของเดือนนี้ — แสดงผลทายได้ แต่คำนวณ edge ไม่ได้"
+    }
+   ]
+  }
+ }
+}

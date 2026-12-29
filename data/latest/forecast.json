@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-29T13:11:44.476Z",
- "seed": 1798549904,
+ "generated_at": "2026-12-29T17:56:22.936Z",
+ "seed": 1798566982,
  "target": {
   "year": 2026,
   "month": 12
@@ -49,7 +49,7 @@
     "month": 12
    },
    "checkAt": "2026-12-31T17:00:00.000Z",
-   "hoursLeft": 51.80431222222222,
+   "hoursLeft": 47.060295555555555,
    "publishDate": "2026-12-28",
    "leaderboard": [
     {
@@ -220,33 +220,35 @@
    ],
    "sim": {
     "companies": {
-     "OpenAI": 0.9823,
-     "Google": 0.0097,
-     "Baidu": 0.0018,
-     "Anthropic": 0.0016,
-     "Z.ai": 0.0015,
-     "Moonshot": 0.0006,
-     "": 0.0006,
-     "Meta": 0.0005,
-     "SpaceXAI": 0.0005,
+     "OpenAI": 0.9864,
+     "Google": 0.0071,
+     "Anthropic": 0.0012,
+     "Baidu": 0.001,
+     "Moonshot": 0.0009,
+     "Z.ai": 0.0008,
+     "Amazon": 0.0006,
+     "SpaceXAI": 0.0006,
+     "": 0.0005,
+     "Meta": 0.0004,
      "ByteDance": 0.0003,
-     "Amazon": 0.0003,
-     "Alibaba": 0.0003
+     "Alibaba": 0.0001,
+     "Xiaomi": 0.0001
     },
     "models": {
-     "GPT-6.3 Astra (Max)": 0.9795,
-     "Google · model ใหม่": 0.0097,
-     "OpenAI · model ใหม่": 0.0028,
-     "Baidu · model ใหม่": 0.0018,
-     "Anthropic · model ใหม่": 0.0016,
-     "Z.ai · model ใหม่": 0.0015,
-     "Moonshot · model ใหม่": 0.0006,
-     " · model ใหม่": 0.0006,
-     "Meta · model ใหม่": 0.0005,
-     "SpaceXAI · model ใหม่": 0.0005,
+     "GPT-6.3 Astra (Max)": 0.9844,
+     "Google · model ใหม่": 0.0071,
+     "OpenAI · model ใหม่": 0.002,
+     "Anthropic · model ใหม่": 0.0012,
+     "Baidu · model ใหม่": 0.001,
+     "Moonshot · model ใหม่": 0.0009,
+     "Z.ai · model ใหม่": 0.0008,
+     "Amazon · model ใหม่": 0.0006,
+     "SpaceXAI · model ใหม่": 0.0006,
+     " · model ใหม่": 0.0005,
+     "Meta · model ใหม่": 0.0004,
      "ByteDance · model ใหม่": 0.0003,
-     "Amazon · model ใหม่": 0.0003,
-     "Alibaba · model ใหม่": 0.0003
+     "Alibaba · model ใหม่": 0.0001,
+     "Xiaomi · model ใหม่": 0.0001
     },
     "n": 10000
    },
@@ -415,9 +417,9 @@
      "stepfun": "StepFun",
      "microsoft": "Microsoft"
     },
-    "hDays": 2.1585130092592593,
+    "hDays": 1.9608456481481482,
     "n": 10000,
-    "seed": 1798549904,
+    "seed": 1798566982,
     "params": {
      "k": 0.5,
      "sigmaFloor": 0,
@@ -586,7 +588,7 @@
     "lagDays": 1
    },
    "reasons": [
-    "จำลอง 10000 รอบ: OpenAI ได้อันดับ 1 98% · เหลือ 2.2 วันถึงเวลาตัดสิน",
+    "จำลอง 10000 รอบ: OpenAI ได้อันดับ 1 99% · เหลือ 2.0 วันถึงเวลาตัดสิน",
     "GPT-6.3 Astra (Max) (OpenAI) นำ Gemini 4 Carbon (High) (Google) อยู่ 5.3 แต้ม — ช่วง CI ยังซ้อนกัน (±15.9) จึงสลับกันได้",
     "ช่วง 14 วันล่าสุด ระยะห่างแคบลง ~0.8 แต้ม/สัปดาห์",
     "โอกาสที่ model ใหม่ (ยังไม่อยู่บน leaderboard) ขึ้นมาเป็นอันดับ 1 รวม 2% — มากสุดคือ Google 1%",
@@ -652,7 +654,7 @@
     {
      "id": "freshness",
      "level": "ok",
-     "text": "leaderboard อัปเดตล่าสุด 2026-12-28 (1.5 วันก่อน)"
+     "text": "leaderboard อัปเดตล่าสุด 2026-12-28 (1.7 วันก่อน)"
     },
     {
      "id": "close-race",
@@ -676,8 +678,8 @@
     },
     {
      "id": "dataset-lag",
-     "level": "ok",
-     "text": "ยังไม่เข้าช่วง 48 ชม. สุดท้าย"
+     "level": "warn",
+     "text": "เหลือไม่ถึง 48 ชม. — ข้อมูล HF อาจช้ากว่าเว็บจริง เปิด arena.ai เช็คด้วยตาก่อนเดิมพัน"
     },
     {
      "id": "unknown-org",
@@ -699,7 +701,7 @@
     "month": 12
    },
    "checkAt": "2026-12-31T17:00:00.000Z",
-   "hoursLeft": 51.80431222222222,
+   "hoursLeft": 47.060295555555555,
    "publishDate": "2026-12-28",
    "leaderboard": [
     {
@@ -870,26 +872,26 @@
    ],
    "sim": {
     "companies": {
-     "OpenAI": 0.9934,
-     "Google": 0.0026,
-     "SpaceXAI": 0.0012,
-     "Anthropic": 0.0007,
+     "OpenAI": 0.9927,
+     "Google": 0.003,
+     "Anthropic": 0.0012,
+     "SpaceXAI": 0.0011,
      "Alibaba": 0.0006,
-     "Moonshot": 0.0005,
-     "Meta": 0.0004,
-     "Baidu": 0.0004,
+     "Baidu": 0.0005,
+     "Moonshot": 0.0004,
+     "Meta": 0.0003,
      "Z.ai": 0.0002
     },
     "models": {
-     "GPT-6.3 Astra (Max)": 0.9895,
-     "OpenAI · model ใหม่": 0.0039,
-     "Google · model ใหม่": 0.0026,
-     "SpaceXAI · model ใหม่": 0.0012,
-     "Anthropic · model ใหม่": 0.0007,
+     "GPT-6.3 Astra (Max)": 0.991,
+     "Google · model ใหม่": 0.003,
+     "OpenAI · model ใหม่": 0.0017,
+     "Anthropic · model ใหม่": 0.0012,
+     "SpaceXAI · model ใหม่": 0.0011,
      "Alibaba · model ใหม่": 0.0006,
-     "Moonshot · model ใหม่": 0.0005,
-     "Meta · model ใหม่": 0.0004,
-     "Baidu · model ใหม่": 0.0004,
+     "Baidu · model ใหม่": 0.0005,
+     "Moonshot · model ใหม่": 0.0004,
+     "Meta · model ใหม่": 0.0003,
      "Z.ai · model ใหม่": 0.0002
     },
     "n": 10000
@@ -1073,9 +1075,9 @@
      "stepfun": "StepFun",
      "microsoft": "Microsoft"
     },
-    "hDays": 2.1585130092592593,
+    "hDays": 1.9608456481481482,
     "n": 10000,
-    "seed": 1798549904,
+    "seed": 1798566982,
     "params": {
      "k": 0.5,
      "sigmaFloor": 0,
@@ -1194,10 +1196,10 @@
     "lagDays": 1
    },
    "reasons": [
-    "จำลอง 10000 รอบ: OpenAI ได้อันดับ 1 99% · เหลือ 2.2 วันถึงเวลาตัดสิน",
+    "จำลอง 10000 รอบ: OpenAI ได้อันดับ 1 99% · เหลือ 2.0 วันถึงเวลาตัดสิน",
     "GPT-6.3 Astra (Max) (OpenAI) นำ Gemini 4 Carbon (High) (Google) อยู่ 20.0 แต้ม — ห่างเกินช่วง CI (±16.0)",
     "ช่วง 14 วันล่าสุด ระยะห่างแทบไม่เปลี่ยน",
-    "โอกาสที่ model ใหม่ (ยังไม่อยู่บน leaderboard) ขึ้นมาเป็นอันดับ 1 รวม 1% — มากสุดคือ OpenAI 0%",
+    "โอกาสที่ model ใหม่ (ยังไม่อยู่บน leaderboard) ขึ้นมาเป็นอันดับ 1 รวม 1% — มากสุดคือ Google 0%",
     "สถิติปีที่ผ่านมา: model ใหม่ที่ติด top 10 ต่อเดือน — Anthropic ~1.2 · Google ~0.8 · Meta ~0.4"
    ],
    "chart": {
@@ -1260,7 +1262,7 @@
     {
      "id": "freshness",
      "level": "ok",
-     "text": "leaderboard อัปเดตล่าสุด 2026-12-28 (1.5 วันก่อน)"
+     "text": "leaderboard อัปเดตล่าสุด 2026-12-28 (1.7 วันก่อน)"
     },
     {
      "id": "close-race",
@@ -1284,8 +1286,8 @@
     },
     {
      "id": "dataset-lag",
-     "level": "ok",
-     "text": "ยังไม่เข้าช่วง 48 ชม. สุดท้าย"
+     "level": "warn",
+     "text": "เหลือไม่ถึง 48 ชม. — ข้อมูล HF อาจช้ากว่าเว็บจริง เปิด arena.ai เช็คด้วยตาก่อนเดิมพัน"
     },
     {
      "id": "unknown-org",

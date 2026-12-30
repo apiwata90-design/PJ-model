@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-30T14:12:58.894Z",
- "seed": 1798639978,
+ "generated_at": "2026-12-30T16:40:37.496Z",
+ "seed": 1798648837,
  "target": {
   "year": 2026,
   "month": 12
@@ -49,7 +49,7 @@
     "month": 12
    },
    "checkAt": "2026-12-31T17:00:00.000Z",
-   "hoursLeft": 26.783640555555557,
+   "hoursLeft": 24.32291777777778,
    "publishDate": "2026-12-28",
    "leaderboard": [
     {
@@ -220,27 +220,19 @@
    ],
    "sim": {
     "companies": {
-     "OpenAI": 0.9985,
-     "Google": 0.0006,
-     "Baidu": 0.0003,
-     "SpaceXAI": 0.0001,
-     "Anthropic": 0.0001,
+     "OpenAI": 0.9995,
+     "Google": 0.0002,
+     "ByteDance": 0.0001,
      "Z.ai": 0.0001,
-     "Moonshot": 0.0001,
-     "Alibaba": 0.0001,
-     "Amazon": 0.0001
+     "Anthropic": 0.0001
     },
     "models": {
-     "GPT-6.3 Astra (Max)": 0.9982,
-     "Google · model ใหม่": 0.0006,
-     "Baidu · model ใหม่": 0.0003,
-     "OpenAI · model ใหม่": 0.0003,
-     "SpaceXAI · model ใหม่": 0.0001,
-     "Anthropic · model ใหม่": 0.0001,
+     "GPT-6.3 Astra (Max)": 0.9994,
+     "Google · model ใหม่": 0.0002,
+     "OpenAI · model ใหม่": 0.0001,
+     "ByteDance · model ใหม่": 0.0001,
      "Z.ai · model ใหม่": 0.0001,
-     "Moonshot · model ใหม่": 0.0001,
-     "Alibaba · model ใหม่": 0.0001,
-     "Amazon · model ใหม่": 0.0001
+     "Anthropic · model ใหม่": 0.0001
     },
     "n": 10000
    },
@@ -409,9 +401,9 @@
      "stepfun": "StepFun",
      "microsoft": "Microsoft"
     },
-    "hDays": 1.1159850231481483,
+    "hDays": 1.0134549074074075,
     "n": 10000,
-    "seed": 1798639978,
+    "seed": 1798648837,
     "params": {
      "k": 0.5,
      "sigmaFloor": 0,
@@ -580,7 +572,7 @@
     "lagDays": 1
    },
    "reasons": [
-    "จำลอง 10000 รอบ: OpenAI ได้อันดับ 1 100% · เหลือ 1.1 วันถึงเวลาตัดสิน",
+    "จำลอง 10000 รอบ: OpenAI ได้อันดับ 1 100% · เหลือ 1.0 วันถึงเวลาตัดสิน",
     "GPT-6.3 Astra (Max) (OpenAI) นำ Gemini 4 Carbon (High) (Google) อยู่ 5.3 แต้ม — ช่วง CI ยังซ้อนกัน (±15.9) จึงสลับกันได้",
     "ช่วง 14 วันล่าสุด ระยะห่างแคบลง ~0.8 แต้ม/สัปดาห์",
     "โอกาสที่ model ใหม่ (ยังไม่อยู่บน leaderboard) ขึ้นมาเป็นอันดับ 1 รวม 0% — มากสุดคือ Google 0%",
@@ -646,7 +638,7 @@
     {
      "id": "freshness",
      "level": "ok",
-     "text": "leaderboard อัปเดตล่าสุด 2026-12-28 (2.6 วันก่อน)"
+     "text": "leaderboard อัปเดตล่าสุด 2026-12-28 (2.7 วันก่อน)"
     },
     {
      "id": "close-race",
@@ -693,7 +685,7 @@
     "month": 12
    },
    "checkAt": "2026-12-31T17:00:00.000Z",
-   "hoursLeft": 26.783640555555557,
+   "hoursLeft": 24.32291777777778,
    "publishDate": "2026-12-28",
    "leaderboard": [
     {
@@ -864,21 +856,14 @@
    ],
    "sim": {
     "companies": {
-     "OpenAI": 0.9993,
-     "Google": 0.0003,
-     "Baidu": 0.0001,
-     "Meta": 0.0001,
-     "SpaceXAI": 0.0001,
-     "Alibaba": 0.0001
+     "OpenAI": 0.9998,
+     "Moonshot": 0.0001,
+     "Google": 0.0001
     },
     "models": {
-     "GPT-6.3 Astra (Max)": 0.999,
-     "Google · model ใหม่": 0.0003,
-     "OpenAI · model ใหม่": 0.0003,
-     "Baidu · model ใหม่": 0.0001,
-     "Meta · model ใหม่": 0.0001,
-     "SpaceXAI · model ใหม่": 0.0001,
-     "Alibaba · model ใหม่": 0.0001
+     "GPT-6.3 Astra (Max)": 0.9998,
+     "Moonshot · model ใหม่": 0.0001,
+     "Google · model ใหม่": 0.0001
     },
     "n": 10000
    },
@@ -1061,9 +1046,9 @@
      "stepfun": "StepFun",
      "microsoft": "Microsoft"
     },
-    "hDays": 1.1159850231481483,
+    "hDays": 1.0134549074074075,
     "n": 10000,
-    "seed": 1798639978,
+    "seed": 1798648837,
     "params": {
      "k": 0.5,
      "sigmaFloor": 0,
@@ -1182,10 +1167,10 @@
     "lagDays": 1
    },
    "reasons": [
-    "จำลอง 10000 รอบ: OpenAI ได้อันดับ 1 100% · เหลือ 1.1 วันถึงเวลาตัดสิน",
+    "จำลอง 10000 รอบ: OpenAI ได้อันดับ 1 100% · เหลือ 1.0 วันถึงเวลาตัดสิน",
     "GPT-6.3 Astra (Max) (OpenAI) นำ Gemini 4 Carbon (High) (Google) อยู่ 20.0 แต้ม — ห่างเกินช่วง CI (±16.0)",
     "ช่วง 14 วันล่าสุด ระยะห่างแทบไม่เปลี่ยน",
-    "โอกาสที่ model ใหม่ (ยังไม่อยู่บน leaderboard) ขึ้นมาเป็นอันดับ 1 รวม 0% — มากสุดคือ Google 0%",
+    "โอกาสที่ model ใหม่ (ยังไม่อยู่บน leaderboard) ขึ้นมาเป็นอันดับ 1 รวม 0% — มากสุดคือ Moonshot 0%",
     "สถิติปีที่ผ่านมา: model ใหม่ที่ติด top 10 ต่อเดือน — Anthropic ~1.2 · Google ~0.8 · Meta ~0.4"
    ],
    "chart": {
@@ -1248,7 +1233,7 @@
     {
      "id": "freshness",
      "level": "ok",
-     "text": "leaderboard อัปเดตล่าสุด 2026-12-28 (2.6 วันก่อน)"
+     "text": "leaderboard อัปเดตล่าสุด 2026-12-28 (2.7 วันก่อน)"
     },
     {
      "id": "close-race",

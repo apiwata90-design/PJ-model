@@ -87,3 +87,4 @@
 {"t":"2026-12-30T16:40:37.496Z","target":"2026-12","markets":{"off":{"ours":{"OpenAI":0.9995,"Google":0.0002,"ByteDance":0.0001,"Z.ai":0.0001,"Anthropic":0.0001},"mid":{}},"on":{"ours":{"OpenAI":0.9998,"Moonshot":0.0001,"Google":0.0001},"mid":{}}}}
 {"t":"2026-12-30T20:45:46.624Z","target":"2026-12","markets":{"off":{"ours":{"OpenAI":1},"mid":{}},"on":{"ours":{"OpenAI":1},"mid":{}}}}
 {"t":"2026-12-30T22:33:48.648Z","target":"2026-12","markets":{"off":{"ours":{"OpenAI":1},"mid":{}},"on":{"ours":{"OpenAI":1},"mid":{}}}}
+{"t":"2026-12-31T02:37:13.958Z","target":"2026-12","markets":{"off":{"ours":{"OpenAI":1},"mid":{}},"on":{"ours":{"OpenAI":1},"mid":{}}}}

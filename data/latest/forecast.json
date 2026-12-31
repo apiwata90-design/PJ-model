@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-31T11:20:40.538Z",
- "seed": 1798716040,
+ "generated_at": "2026-12-31T12:14:56.401Z",
+ "seed": 1798719296,
  "target": {
   "year": 2026,
   "month": 12
@@ -49,7 +49,7 @@
     "month": 12
    },
    "checkAt": "2026-12-31T17:00:00.000Z",
-   "hoursLeft": 5.655406111111111,
+   "hoursLeft": 4.750999722222223,
    "publishDate": "2026-12-28",
    "leaderboard": [
     {
@@ -392,9 +392,9 @@
      "stepfun": "StepFun",
      "microsoft": "Microsoft"
     },
-    "hDays": 0.23564192129629627,
+    "hDays": 0.1979583217592593,
     "n": 10000,
-    "seed": 1798716040,
+    "seed": 1798719296,
     "params": {
      "k": 0.5,
      "sigmaFloor": 0,
@@ -676,7 +676,7 @@
     "month": 12
    },
    "checkAt": "2026-12-31T17:00:00.000Z",
-   "hoursLeft": 5.655406111111111,
+   "hoursLeft": 4.750999722222223,
    "publishDate": "2026-12-28",
    "leaderboard": [
     {
@@ -1033,9 +1033,9 @@
      "stepfun": "StepFun",
      "microsoft": "Microsoft"
     },
-    "hDays": 0.23564192129629627,
+    "hDays": 0.1979583217592593,
     "n": 10000,
-    "seed": 1798716040,
+    "seed": 1798719296,
     "params": {
      "k": 0.5,
      "sigmaFloor": 0,

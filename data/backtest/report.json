@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T01:34:32.231Z",
+ "generated_at": "2027-01-02T09:52:27.089Z",
  "months": 24,
  "markets": {
   "off": {
@@ -7,96 +7,13 @@
     "k": 0.5,
     "sigmaFloor": 0,
     "newModelScale": 0.5,
-    "trainBrier": 0.22023754166666662,
-    "testBrier": 0.16972116666666662,
-    "testBrierDefault": 0.20589500000000005,
+    "trainBrier": 0.22057374999999993,
+    "testBrier": 0.17203008333333333,
+    "testBrierDefault": 0.21371970833333342,
     "trainMonths": 12,
     "testMonths": 12
    },
    "rows": [
-    {
-     "month": "2024-12",
-     "h": 15,
-     "asOf": "2024-12-15",
-     "actual": "OpenAI",
-     "leader": "OpenAI",
-     "probs": {
-      "OpenAI": 0.8065,
-      "Google": 0.072,
-      "Mistral": 0.024,
-      "Anthropic": 0.0175,
-      "SpaceXAI": 0.0155,
-      "Z.ai": 0.015,
-      "Meta": 0.015,
-      "01 AI": 0.0115,
-      "NexusFlow": 0.011,
-      "Alibaba": 0.006,
-      "Nvidia": 0.006
-     },
-     "brier": 0.044524000000000015,
-     "logLoss": 0.21505138141687352,
-     "leaderBrier": 0
-    },
-    {
-     "month": "2024-12",
-     "h": 7,
-     "asOf": "2024-12-22",
-     "actual": "OpenAI",
-     "leader": "OpenAI",
-     "probs": {
-      "OpenAI": 0.903,
-      "Google": 0.0205,
-      "Mistral": 0.0145,
-      "SpaceXAI": 0.0115,
-      "Anthropic": 0.0105,
-      "Alibaba": 0.0075,
-      "NexusFlow": 0.0075,
-      "DeepSeek": 0.0065,
-      "Meta": 0.0065,
-      "Z.ai": 0.006,
-      "01 AI": 0.003,
-      "Nvidia": 0.003
-     },
-     "brier": 0.010532999999999999,
-     "logLoss": 0.10203272556515161,
-     "leaderBrier": 0
-    },
-    {
-     "month": "2024-12",
-     "h": 3,
-     "asOf": "2024-12-22",
-     "actual": "OpenAI",
-     "leader": "OpenAI",
-     "probs": {
-      "OpenAI": 0.9695,
-      "Google": 0.013,
-      "SpaceXAI": 0.005,
-      "Anthropic": 0.003,
-      "NexusFlow": 0.002,
-      "Alibaba": 0.002,
-      "01 AI": 0.0015,
-      "DeepSeek": 0.001,
-      "Mistral": 0.001,
-      "Meta": 0.001,
-      "Z.ai": 0.001
-     },
-     "brier": 0.0011474999999999981,
-     "logLoss": 0.030974804299430527,
-     "leaderBrier": 0
-    },
-    {
-     "month": "2024-12",
-     "h": 1,
-     "asOf": "2024-12-22",
-     "actual": "OpenAI",
-     "leader": "OpenAI",
-     "probs": {
-      "OpenAI": 1
-     },
-     "brier": 0,
-     "logLoss": 0,
-     "leaderBrier": 0
-    },
     {
      "month": "2025-01",
      "h": 15,
@@ -2115,31 +2032,118 @@
      "brier": 0,
      "logLoss": 0,
      "leaderBrier": 0
+    },
+    {
+     "month": "2026-12",
+     "h": 15,
+     "asOf": "2026-12-15",
+     "actual": "OpenAI",
+     "leader": "OpenAI",
+     "probs": {
+      "OpenAI": 0.658,
+      "Google": 0.15,
+      "Baidu": 0.046,
+      "Anthropic": 0.037,
+      "Z.ai": 0.023,
+      "Moonshot": 0.0185,
+      "": 0.015,
+      "Amazon": 0.0135,
+      "SpaceXAI": 0.0125,
+      "ByteDance": 0.0115,
+      "Meta": 0.0085,
+      "Alibaba": 0.0055,
+      "Xiaomi": 0.001
+     },
+     "brier": 0.14461949999999998,
+     "logLoss": 0.4185503476568198,
+     "leaderBrier": 0
+    },
+    {
+     "month": "2026-12",
+     "h": 7,
+     "asOf": "2026-12-23",
+     "actual": "OpenAI",
+     "leader": "OpenAI",
+     "probs": {
+      "OpenAI": 0.8585,
+      "Google": 0.0645,
+      "Baidu": 0.0175,
+      "Anthropic": 0.0155,
+      "Z.ai": 0.011,
+      "SpaceXAI": 0.006,
+      "Meta": 0.006,
+      "ByteDance": 0.0055,
+      "Amazon": 0.005,
+      "Moonshot": 0.0045,
+      "": 0.0045,
+      "Alibaba": 0.001,
+      "Xiaomi": 0.0005
+     },
+     "brier": 0.025018999999999993,
+     "logLoss": 0.15256859864460678,
+     "leaderBrier": 0
+    },
+    {
+     "month": "2026-12",
+     "h": 3,
+     "asOf": "2026-12-24",
+     "actual": "OpenAI",
+     "leader": "OpenAI",
+     "probs": {
+      "OpenAI": 0.94,
+      "Google": 0.024,
+      "Anthropic": 0.0065,
+      "SpaceXAI": 0.006,
+      "Amazon": 0.006,
+      "Z.ai": 0.0055,
+      "Baidu": 0.003,
+      "": 0.0025,
+      "Moonshot": 0.0025,
+      "Meta": 0.002,
+      "ByteDance": 0.0015,
+      "Xiaomi": 0.0005
+     },
+     "brier": 0.004348500000000005,
+     "logLoss": 0.06187540371808753,
+     "leaderBrier": 0
+    },
+    {
+     "month": "2026-12",
+     "h": 1,
+     "asOf": "2026-12-28",
+     "actual": "OpenAI",
+     "leader": "OpenAI",
+     "probs": {
+      "OpenAI": 1
+     },
+     "brier": 0,
+     "logLoss": 0,
+     "leaderBrier": 0
     }
    ],
    "n": 96,
-   "brier": 0.19514515624999987,
-   "logLoss": 0.55135473972552,
+   "brier": 0.19637205729166654,
+   "logLoss": 0.5543228172123748,
    "hitRate": 0.8958333333333334,
    "leaderBrier": 0.20833333333333334,
    "calibration": [
     {
      "bin": 0,
-     "n": 851,
-     "meanP": 0.012727967097532314,
-     "freq": 0.009400705052878966
+     "n": 854,
+     "meanP": 0.012768149882903975,
+     "freq": 0.00936768149882904
     },
     {
      "bin": 0.1,
-     "n": 3,
-     "meanP": 0.12266666666666666,
-     "freq": 0.3333333333333333
+     "n": 4,
+     "meanP": 0.1295,
+     "freq": 0.25
     },
     {
      "bin": 0.6,
-     "n": 10,
-     "meanP": 0.67095,
-     "freq": 0.8
+     "n": 11,
+     "meanP": 0.6697727272727273,
+     "freq": 0.8181818181818182
     },
     {
      "bin": 0.7,
@@ -2150,1040 +2154,26 @@
     {
      "bin": 0.8,
      "n": 24,
-     "meanP": 0.8487083333333335,
+     "meanP": 0.8508750000000002,
      "freq": 0.8333333333333334
     },
     {
      "bin": 0.9,
-     "n": 51,
-     "meanP": 0.9720980392156865,
-     "freq": 0.9411764705882353
+     "n": 50,
+     "meanP": 0.9728900000000001,
+     "freq": 0.94
     }
    ],
-   "market": {
-    "n": 72,
-    "brier": 0.07469599652777782,
-    "oursBrierSame": 0.41514318055555566,
-    "proxyAgreement": 0.7222222222222222,
-    "rows": [
-     {
-      "month": "2025-02",
-      "h": 15,
-      "resolved": "xAI",
-      "hfActual": "DeepSeek",
-      "probs": {
-       "Google": 0.775,
-       "DeepSeek": 0.0035,
-       "OpenAI": 0.085,
-       "Meta": 0.0025,
-       "xAI": 0.1005,
-       "Alibaba": 0.0025
-      },
-      "brier": 1.416975,
-      "oursBrier": 1.4159285000000001
-     },
-     {
-      "month": "2025-02",
-      "h": 7,
-      "resolved": "xAI",
-      "hfActual": "DeepSeek",
-      "probs": {
-       "Google": 0.023,
-       "DeepSeek": 0.0065,
-       "OpenAI": 0.141,
-       "Meta": 0.004,
-       "xAI": 0.805,
-       "Alibaba": 0.0055
-      },
-      "brier": 0.05852349999999998,
-      "oursBrier": 1.67728
-     },
-     {
-      "month": "2025-02",
-      "h": 3,
-      "resolved": "xAI",
-      "hfActual": "DeepSeek",
-      "probs": {
-       "Google": 0.007,
-       "DeepSeek": 0.0015,
-       "OpenAI": 0.0385,
-       "xAI": 0.8395,
-       "Alibaba": 0.0025
-      },
-      "brier": 0.02729999999999999,
-      "oursBrier": 1.8649075000000002
-     },
-     {
-      "month": "2025-02",
-      "h": 1,
-      "resolved": "xAI",
-      "hfActual": "DeepSeek",
-      "probs": {
-       "DeepSeek": 0.0025,
-       "xAI": 0.9005
-      },
-      "brier": 0.009906500000000006,
-      "oursBrier": 2
-     },
-     {
-      "month": "2025-03",
-      "h": 15,
-      "resolved": "Google",
-      "hfActual": "OpenAI",
-      "probs": {
-       "Google": 0.065,
-       "OpenAI": 0.125,
-       "Meta": 0.0035,
-       "DeepSeek": 0.0145
-      },
-      "brier": 0.8900725000000002,
-      "oursBrier": 1.3661355
-     },
-     {
-      "month": "2025-03",
-      "h": 7,
-      "resolved": "Google",
-      "hfActual": "OpenAI",
-      "probs": {
-       "Google": 0.0495,
-       "OpenAI": 0.025,
-       "Meta": 0.001,
-       "DeepSeek": 0.0055
-      },
-      "brier": 0.9041065,
-      "oursBrier": 1.6692414999999998
-     },
-     {
-      "month": "2025-03",
-      "h": 3,
-      "resolved": "Google",
-      "hfActual": "OpenAI",
-      "probs": {
-       "Google": 0.972,
-       "OpenAI": 0.004
-      },
-      "brier": 0.0008000000000000013,
-      "oursBrier": 1.9099994999999996
-     },
-     {
-      "month": "2025-03",
-      "h": 1,
-      "resolved": "Google",
-      "hfActual": "OpenAI",
-      "probs": {
-       "Google": 0.9815,
-       "OpenAI": 0.008
-      },
-      "brier": 0.0004062499999999985,
-      "oursBrier": 2
-     },
-     {
-      "month": "2025-04",
-      "h": 15,
-      "resolved": "Google",
-      "hfActual": "OpenAI",
-      "probs": {
-       "Google": 0.61,
-       "OpenAI": 0.3,
-       "DeepSeek": 0.015,
-       "Anthropic": 0.0075,
-       "Meta": 0.0085,
-       "Alibaba": 0.0105
-      },
-      "brier": 0.24256375000000002,
-      "oursBrier": 1.4810855
-     },
-     {
-      "month": "2025-04",
-      "h": 7,
-      "resolved": "Google",
-      "hfActual": "OpenAI",
-      "probs": {
-       "Google": 0.75,
-       "OpenAI": 0.235,
-       "DeepSeek": 0.0065,
-       "Anthropic": 0.0025,
-       "Meta": 0.0035
-      },
-      "brier": 0.11778575,
-      "oursBrier": 1.7404330000000003
-     },
-     {
-      "month": "2025-04",
-      "h": 3,
-      "resolved": "Google",
-      "hfActual": "OpenAI",
-      "probs": {
-       "Google": 0.9665,
-       "OpenAI": 0.022
-      },
-      "brier": 0.0016062499999999983,
-      "oursBrier": 1.912832
-     },
-     {
-      "month": "2025-04",
-      "h": 1,
-      "resolved": "Google",
-      "hfActual": "OpenAI",
-      "probs": {
-       "Google": 0.978,
-       "OpenAI": 0.008
-      },
-      "brier": 0.0005480000000000009,
-      "oursBrier": 2
-     },
-     {
-      "month": "2025-05",
-      "h": 15,
-      "resolved": "Google",
-      "hfActual": "OpenAI",
-      "probs": {
-       "Google": 0.8,
-       "OpenAI": 0.043,
-       "DeepSeek": 0.021,
-       "Meta": 0.001,
-       "Anthropic": 0.018
-      },
-      "brier": 0.04261499999999997,
-      "oursBrier": 1.5094825
-     },
-     {
-      "month": "2025-05",
-      "h": 7,
-      "resolved": "Google",
-      "hfActual": "OpenAI",
-      "probs": {
-       "Google": 0.905,
-       "OpenAI": 0.0115,
-       "Meta": 0.0005,
-       "Anthropic": 0.056
-      },
-      "brier": 0.012293499999999995,
-      "oursBrier": 1.7225279999999994
-     },
-     {
-      "month": "2025-05",
-      "h": 3,
-      "resolved": "Google",
-      "hfActual": "OpenAI",
-      "probs": {
-       "Google": 0.9615,
-       "OpenAI": 0.013
-      },
-      "brier": 0.0016512499999999982,
-      "oursBrier": 1.9040749999999997
-     },
-     {
-      "month": "2025-05",
-      "h": 1,
-      "resolved": "Google",
-      "hfActual": "OpenAI",
-      "probs": {
-       "Google": 0.974,
-       "OpenAI": 0.0045
-      },
-      "brier": 0.0006962500000000012,
-      "oursBrier": 2
-     },
-     {
-      "month": "2025-07",
-      "h": 15,
-      "resolved": "Google",
-      "hfActual": "Google",
-      "probs": {
-       "Google": 0.925,
-       "OpenAI": 0.04,
-       "DeepSeek": 0.004,
-       "Meta": 0.0035
-      },
-      "brier": 0.007253249999999994,
-      "oursBrier": 0.0738235
-     },
-     {
-      "month": "2025-07",
-      "h": 7,
-      "resolved": "Google",
-      "hfActual": "Google",
-      "probs": {
-       "Google": 0.945,
-       "OpenAI": 0.034,
-       "Meta": 0.0015
-      },
-      "brier": 0.0041832500000000055,
-      "oursBrier": 0.01830699999999999
-     },
-     {
-      "month": "2025-07",
-      "h": 3,
-      "resolved": "Google",
-      "hfActual": "Google",
-      "probs": {
-       "Google": 0.9745
-      },
-      "brier": 0.0006502499999999984,
-      "oursBrier": 0.0014700000000000021
-     },
-     {
-      "month": "2025-07",
-      "h": 1,
-      "resolved": "Google",
-      "hfActual": "Google",
-      "probs": {
-       "Google": 0.9765
-      },
-      "brier": 0.0005522499999999984,
-      "oursBrier": 0
-     },
-     {
-      "month": "2025-08",
-      "h": 15,
-      "resolved": "Google",
-      "hfActual": "Google",
-      "probs": {
-       "OpenAI": 0.0425,
-       "Meta": 0.002,
-       "Anthropic": 0.002,
-       "Google": 0.93,
-       "DeepSeek": 0.0035,
-       "Alibaba": 0.0005
-      },
-      "brier": 0.006726749999999994,
-      "oursBrier": 0.11012299999999998
-     },
-     {
-      "month": "2025-08",
-      "h": 7,
-      "resolved": "Google",
-      "hfActual": "Google",
-      "probs": {
-       "OpenAI": 0.009,
-       "Meta": 0.002,
-       "Anthropic": 0.0025,
-       "Google": 0.969,
-       "DeepSeek": 0.0055,
-       "Alibaba": 0.0005
-      },
-      "brier": 0.0010827500000000017,
-      "oursBrier": 0.0204495
-     },
-     {
-      "month": "2025-08",
-      "h": 3,
-      "resolved": "Google",
-      "hfActual": "Google",
-      "probs": {
-       "OpenAI": 0.0035,
-       "Google": 0.9905
-      },
-      "brier": 0.0001024999999999991,
-      "oursBrier": 0.0025929999999999994
-     },
-     {
-      "month": "2025-08",
-      "h": 1,
-      "resolved": "Google",
-      "hfActual": "Google",
-      "probs": {
-       "Google": 0.996
-      },
-      "brier": 0.00001600000000000003,
-      "oursBrier": 0
-     },
-     {
-      "month": "2025-09",
-      "h": 15,
-      "resolved": "Google",
-      "hfActual": "Google",
-      "probs": {
-       "OpenAI": 0.014,
-       "Meta": 0.0015,
-       "Anthropic": 0.022,
-       "Google": 0.945,
-       "DeepSeek": 0.0035,
-       "Alibaba": 0.0025,
-       "Z.ai": 0.0015
-      },
-      "brier": 0.003728000000000006,
-      "oursBrier": 0.09173350000000001
-     },
-     {
-      "month": "2025-09",
-      "h": 7,
-      "resolved": "Google",
-      "hfActual": "Google",
-      "probs": {
-       "OpenAI": 0.003,
-       "Anthropic": 0.005,
-       "Google": 0.986,
-       "DeepSeek": 0.002,
-       "Alibaba": 0.002
-      },
-      "brier": 0.0002380000000000003,
-      "oursBrier": 0.017195000000000002
-     },
-     {
-      "month": "2025-09",
-      "h": 3,
-      "resolved": "Google",
-      "hfActual": "Google",
-      "probs": {
-       "Google": 0.989
-      },
-      "brier": 0.00012100000000000022,
-      "oursBrier": 0.0025850000000000035
-     },
-     {
-      "month": "2025-09",
-      "h": 1,
-      "resolved": "Google",
-      "hfActual": "Google",
-      "probs": {
-       "Google": 0.9945
-      },
-      "brier": 0.000030249999999999444,
-      "oursBrier": 0
-     },
-     {
-      "month": "2025-10",
-      "h": 15,
-      "resolved": "Google",
-      "hfActual": "Google",
-      "probs": {
-       "OpenAI": 0.006,
-       "Anthropic": 0.0105,
-       "Google": 0.964,
-       "DeepSeek": 0.0035,
-       "Alibaba": 0.007,
-       "Z.ai": 0.0025,
-       "Tencent": 0.0015
-      },
-      "brier": 0.0015120000000000023,
-      "oursBrier": 0.09017649999999998
-     },
-     {
-      "month": "2025-10",
-      "h": 7,
-      "resolved": "Google",
-      "hfActual": "Google",
-      "probs": {
-       "OpenAI": 0.004,
-       "Anthropic": 0.0095,
-       "Google": 0.975,
-       "DeepSeek": 0.0025,
-       "Alibaba": 0.006,
-       "Z.ai": 0.003
-      },
-      "brier": 0.0007825000000000011,
-      "oursBrier": 0.0211415
-     },
-     {
-      "month": "2025-10",
-      "h": 3,
-      "resolved": "Google",
-      "hfActual": "Google",
-      "probs": {
-       "OpenAI": 0.003,
-       "Google": 0.9885,
-       "Alibaba": 0.003
-      },
-      "brier": 0.00015024999999999896,
-      "oursBrier": 0.003271000000000005
-     },
-     {
-      "month": "2025-10",
-      "h": 1,
-      "resolved": "Google",
-      "hfActual": "Google",
-      "probs": {
-       "Google": 0.9955
-      },
-      "brier": 0.000020249999999999537,
-      "oursBrier": 0
-     },
-     {
-      "month": "2025-11",
-      "h": 15,
-      "resolved": "Google",
-      "hfActual": "Google",
-      "probs": {
-       "Google": 0.9385,
-       "Anthropic": 0.007,
-       "OpenAI": 0.036,
-       "Alibaba": 0.0025,
-       "Z.ai": 0.002,
-       "DeepSeek": 0.003,
-       "Mistral": 0.0015
-      },
-      "brier": 0.00514875,
-      "oursBrier": 0.08674849999999998
-     },
-     {
-      "month": "2025-11",
-      "h": 7,
-      "resolved": "Google",
-      "hfActual": "Google",
-      "probs": {
-       "Google": 0.983,
-       "OpenAI": 0.006,
-       "Alibaba": 0.002
-      },
-      "brier": 0.0003290000000000005,
-      "oursBrier": 0.011473499999999996
-     },
-     {
-      "month": "2025-11",
-      "h": 3,
-      "resolved": "Google",
-      "hfActual": "Google",
-      "probs": {
-       "Google": 0.9915
-      },
-      "brier": 0.00007224999999999918,
-      "oursBrier": 0.0014680000000000016
-     },
-     {
-      "month": "2025-11",
-      "h": 1,
-      "resolved": "Google",
-      "hfActual": "Google",
-      "probs": {
-       "Google": 0.998
-      },
-      "brier": 0.0000040000000000000074,
-      "oursBrier": 0
-     },
-     {
-      "month": "2026-01",
-      "h": 15,
-      "resolved": "Google",
-      "hfActual": "Google",
-      "probs": {
-       "Google": 0.9445,
-       "Anthropic": 0.004,
-       "OpenAI": 0.0085,
-       "Alibaba": 0.0015,
-       "Z.ai": 0.0005,
-       "DeepSeek": 0.0015
-      },
-      "brier": 0.003173249999999999,
-      "oursBrier": 0.0410395
-     },
-     {
-      "month": "2026-01",
-      "h": 7,
-      "resolved": "Google",
-      "hfActual": "Google",
-      "probs": {
-       "Google": 0.9845,
-       "Anthropic": 0.002,
-       "OpenAI": 0.0045,
-       "Alibaba": 0.0005
-      },
-      "brier": 0.00026474999999999866,
-      "oursBrier": 0.011818000000000006
-     },
-     {
-      "month": "2026-01",
-      "h": 3,
-      "resolved": "Google",
-      "hfActual": "Google",
-      "probs": {
-       "Google": 0.9905
-      },
-      "brier": 0.0000902499999999991,
-      "oursBrier": 0.0015605000000000026
-     },
-     {
-      "month": "2026-01",
-      "h": 1,
-      "resolved": "Google",
-      "hfActual": "Google",
-      "probs": {
-       "Google": 0.9975
-      },
-      "brier": 0.0000062499999999997335,
-      "oursBrier": 0
-     },
-     {
-      "month": "2026-02",
-      "h": 15,
-      "resolved": "Anthropic",
-      "hfActual": "Anthropic",
-      "probs": {
-       "Google": 0.245,
-       "OpenAI": 0.026,
-       "Anthropic": 0.705,
-       "DeepSeek": 0.006,
-       "Mistral": 0.0005
-      },
-      "brier": 0.14776225000000004,
-      "oursBrier": 0.05862200000000001
-     },
-     {
-      "month": "2026-02",
-      "h": 7,
-      "resolved": "Anthropic",
-      "hfActual": "Anthropic",
-      "probs": {
-       "Google": 0.075,
-       "OpenAI": 0.012,
-       "Anthropic": 0.895,
-       "DeepSeek": 0.007,
-       "Mistral": 0.0005
-      },
-      "brier": 0.016843249999999997,
-      "oursBrier": 0.021983499999999982
-     },
-     {
-      "month": "2026-02",
-      "h": 3,
-      "resolved": "Anthropic",
-      "hfActual": "Anthropic",
-      "probs": {
-       "Google": 0.0225,
-       "Anthropic": 0.949
-      },
-      "brier": 0.003107250000000005,
-      "oursBrier": 0.0024680000000000045
-     },
-     {
-      "month": "2026-02",
-      "h": 1,
-      "resolved": "Anthropic",
-      "hfActual": "Anthropic",
-      "probs": {
-       "Anthropic": 0.989
-      },
-      "brier": 0.00012100000000000022,
-      "oursBrier": 0
-     },
-     {
-      "month": "2026-03",
-      "h": 15,
-      "resolved": "Anthropic",
-      "hfActual": "Anthropic",
-      "probs": {
-       "Google": 0.045,
-       "Anthropic": 0.912,
-       "OpenAI": 0.013,
-       "Alibaba": 0.0015,
-       "Baidu": 0.0015,
-       "DeepSeek": 0.007,
-       "Mistral": 0.0005
-      },
-      "brier": 0.009991749999999995,
-      "oursBrier": 0.07618449999999999
-     },
-     {
-      "month": "2026-03",
-      "h": 7,
-      "resolved": "Anthropic",
-      "hfActual": "Anthropic",
-      "probs": {
-       "Google": 0.0125,
-       "Anthropic": 0.9665,
-       "OpenAI": 0.0035,
-       "Alibaba": 0.0015,
-       "Z.ai": 0.0005,
-       "DeepSeek": 0.0035,
-       "Mistral": 0.0005
-      },
-      "brier": 0.0013057499999999988,
-      "oursBrier": 0.03515149999999999
-     },
-     {
-      "month": "2026-03",
-      "h": 3,
-      "resolved": "Anthropic",
-      "hfActual": "Anthropic",
-      "probs": {
-       "Google": 0.0035,
-       "Anthropic": 0.988,
-       "OpenAI": 0.0015
-      },
-      "brier": 0.00015850000000000025,
-      "oursBrier": 0.0038924999999999993
-     },
-     {
-      "month": "2026-03",
-      "h": 1,
-      "resolved": "Anthropic",
-      "hfActual": "Anthropic",
-      "probs": {
-       "Anthropic": 0.9975
-      },
-      "brier": 0.0000062499999999997335,
-      "oursBrier": 0
-     },
-     {
-      "month": "2026-04",
-      "h": 15,
-      "resolved": "Anthropic",
-      "hfActual": "Anthropic",
-      "probs": {
-       "Google": 0.012,
-       "OpenAI": 0.043,
-       "Alibaba": 0.0015,
-       "ByteDance": 0.0015,
-       "Z.ai": 0.0015,
-       "Mistral": 0.0015
-      },
-      "brier": 1.002002,
-      "oursBrier": 0.10057599999999998
-     },
-     {
-      "month": "2026-04",
-      "h": 7,
-      "resolved": "Anthropic",
-      "hfActual": "Anthropic",
-      "probs": {
-       "Anthropic": 0.695,
-       "Google": 0.002,
-       "OpenAI": 0.3,
-       "Alibaba": 0.0015,
-       "Z.ai": 0.0015,
-       "Mistral": 0.0005,
-       "DeepSeek": 0.0015
-      },
-      "brier": 0.18303600000000006,
-      "oursBrier": 0.029000500000000012
-     },
-     {
-      "month": "2026-04",
-      "h": 3,
-      "resolved": "Anthropic",
-      "hfActual": "Anthropic",
-      "probs": {
-       "Anthropic": 0.935,
-       "Google": 0.0025,
-       "OpenAI": 0.062
-      },
-      "brier": 0.008075249999999992,
-      "oursBrier": 0.0036089999999999994
-     },
-     {
-      "month": "2026-04",
-      "h": 1,
-      "resolved": "Anthropic",
-      "hfActual": "Anthropic",
-      "probs": {
-       "Anthropic": 0.9925
-      },
-      "brier": 0.00005624999999999927,
-      "oursBrier": 0
-     },
-     {
-      "month": "2026-05",
-      "h": 15,
-      "resolved": "Anthropic",
-      "hfActual": "Anthropic",
-      "probs": {
-       "Anthropic": 0.815,
-       "Google": 0.185,
-       "OpenAI": 0.0105,
-       "Alibaba": 0.0005,
-       "ByteDance": 0.0015,
-       "Baidu": 0.0005,
-       "Amazon": 0.0005,
-       "Z.ai": 0.0015,
-       "Mistral": 0.0005,
-       "DeepSeek": 0.0005
-      },
-      "brier": 0.06856599999999997,
-      "oursBrier": 0.105594
-     },
-     {
-      "month": "2026-05",
-      "h": 7,
-      "resolved": "Anthropic",
-      "hfActual": "Anthropic",
-      "probs": {
-       "Anthropic": 0.9805,
-       "Google": 0.006,
-       "OpenAI": 0.0055,
-       "Alibaba": 0.0005,
-       "Baidu": 0.0005,
-       "Amazon": 0.0005,
-       "Z.ai": 0.0005,
-       "Mistral": 0.0005
-      },
-      "brier": 0.00044774999999999844,
-      "oursBrier": 0.033849000000000025
-     },
-     {
-      "month": "2026-05",
-      "h": 3,
-      "resolved": "Anthropic",
-      "hfActual": "Anthropic",
-      "probs": {
-       "Anthropic": 0.9885,
-       "Google": 0.005
-      },
-      "brier": 0.00015724999999999897,
-      "oursBrier": 0.005112500000000002
-     },
-     {
-      "month": "2026-05",
-      "h": 1,
-      "resolved": "Anthropic",
-      "hfActual": "Anthropic",
-      "probs": {
-       "Anthropic": 0.997
-      },
-      "brier": 0.000009000000000000015,
-      "oursBrier": 0
-     },
-     {
-      "month": "2026-06",
-      "h": 15,
-      "resolved": "Anthropic",
-      "hfActual": "Anthropic",
-      "probs": {
-       "Google": 0.065,
-       "Anthropic": 0.8985,
-       "OpenAI": 0.0295,
-       "Alibaba": 0.0005,
-       "Z.ai": 0.0015,
-       "DeepSeek": 0.0005,
-       "Moonshot": 0.0005,
-       "Mistral": 0.0005,
-       "Amazon": 0.0005,
-       "Baidu": 0.0005,
-       "ByteDance": 0.0005
-      },
-      "brier": 0.01540150000000001,
-      "oursBrier": 0.12240099999999997
-     },
-     {
-      "month": "2026-06",
-      "h": 7,
-      "resolved": "Anthropic",
-      "hfActual": "Anthropic",
-      "probs": {
-       "Google": 0.0075,
-       "Anthropic": 0.9815,
-       "OpenAI": 0.0105,
-       "Alibaba": 0.0005,
-       "Z.ai": 0.0005,
-       "DeepSeek": 0.0005,
-       "Mistral": 0.0005
-      },
-      "brier": 0.0005097499999999987,
-      "oursBrier": 0.027318500000000006
-     },
-     {
-      "month": "2026-06",
-      "h": 3,
-      "resolved": "Anthropic",
-      "hfActual": "Anthropic",
-      "probs": {
-       "Anthropic": 0.989
-      },
-      "brier": 0.00012100000000000022,
-      "oursBrier": 0.002289999999999999
-     },
-     {
-      "month": "2026-06",
-      "h": 1,
-      "resolved": "Anthropic",
-      "hfActual": "Anthropic",
-      "probs": {
-       "Anthropic": 0.9955
-      },
-      "brier": 0.000020249999999999537,
-      "oursBrier": 0
-     },
-     {
-      "month": "2026-07",
-      "h": 15,
-      "resolved": "Anthropic",
-      "hfActual": "Anthropic",
-      "probs": {
-       "Google": 0.013,
-       "Anthropic": 0.9715,
-       "OpenAI": 0.005,
-       "Alibaba": 0.0005,
-       "Z.ai": 0.0005,
-       "DeepSeek": 0.0005,
-       "Moonshot": 0.002,
-       "Mistral": 0.0005,
-       "Amazon": 0.0005,
-       "Baidu": 0.0005,
-       "ByteDance": 0.0005
-      },
-      "brier": 0.0010119999999999986,
-      "oursBrier": 0.10243650000000003
-     },
-     {
-      "month": "2026-07",
-      "h": 7,
-      "resolved": "Anthropic",
-      "hfActual": "Anthropic",
-      "probs": {
-       "Google": 0.0055,
-       "Anthropic": 0.9905,
-       "OpenAI": 0.0025,
-       "Alibaba": 0.0005,
-       "Mistral": 0.0005,
-       "Amazon": 0.0005
-      },
-      "brier": 0.00012749999999999911,
-      "oursBrier": 0.022734000000000004
-     },
-     {
-      "month": "2026-07",
-      "h": 3,
-      "resolved": "Anthropic",
-      "hfActual": "Anthropic",
-      "probs": {
-       "Anthropic": 0.9945,
-       "Z.ai": 0.0005
-      },
-      "brier": 0.000030499999999999444,
-      "oursBrier": 0.002651999999999998
-     },
-     {
-      "month": "2026-07",
-      "h": 1,
-      "resolved": "Anthropic",
-      "hfActual": "Anthropic",
-      "probs": {
-       "Anthropic": 0.9985
-      },
-      "brier": 0.0000022499999999998374,
-      "oursBrier": 0
-     },
-     {
-      "month": "2026-09",
-      "h": 15,
-      "resolved": "Anthropic",
-      "hfActual": "Google",
-      "probs": {
-       "Anthropic": 0.961,
-       "Meta": 0.004,
-       "Google": 0.0175,
-       "Alibaba": 0.0005,
-       "Moonshot": 0.0005,
-       "OpenAI": 0.0065,
-       "Baidu": 0.0005,
-       "SpaceXAI": 0.0015,
-       "Amazon": 0.0005,
-       "ByteDance": 0.0005,
-       "Mistral": 0.0005
-      },
-      "brier": 0.001889250000000003,
-      "oursBrier": 0.12193300000000001
-     },
-     {
-      "month": "2026-09",
-      "h": 7,
-      "resolved": "Anthropic",
-      "hfActual": "Google",
-      "probs": {
-       "Anthropic": 0.983,
-       "Meta": 0.0015,
-       "Google": 0.0025,
-       "Alibaba": 0.0005,
-       "OpenAI": 0.0085,
-       "Baidu": 0.0005,
-       "SpaceXAI": 0.0005
-      },
-      "brier": 0.00037050000000000044,
-      "oursBrier": 0.03394600000000002
-     },
-     {
-      "month": "2026-09",
-      "h": 3,
-      "resolved": "Anthropic",
-      "hfActual": "Google",
-      "probs": {
-       "Anthropic": 0.9965
-      },
-      "brier": 0.000012249999999999634,
-      "oursBrier": 0.0026495000000000047
-     },
-     {
-      "month": "2026-09",
-      "h": 1,
-      "resolved": "Anthropic",
-      "hfActual": "Google",
-      "probs": {
-       "Anthropic": 0.9945
-      },
-      "brier": 0.000030249999999999444,
-      "oursBrier": 0
-     },
-     {
-      "month": "2026-10",
-      "h": 15,
-      "resolved": "Google",
-      "hfActual": "Google",
-      "probs": {
-       "Anthropic": 0.235,
-       "Meta": 0.0035,
-       "Google": 0.7165,
-       "Moonshot": 0.0005,
-       "OpenAI": 0.0065,
-       "Baidu": 0.0005,
-       "Z.ai": 0.0005,
-       "SpaceXAI": 0.0015,
-       "Amazon": 0.0005,
-       "ByteDance": 0.0005
-      },
-      "brier": 0.13565525000000003,
-      "oursBrier": 0.14348200000000003
-     },
-     {
-      "month": "2026-10",
-      "h": 7,
-      "resolved": "Google",
-      "hfActual": "Google",
-      "probs": {
-       "Anthropic": 0.08,
-       "Google": 0.906,
-       "OpenAI": 0.007,
-       "Baidu": 0.0005,
-       "Z.ai": 0.0005,
-       "SpaceXAI": 0.0005
-      },
-      "brier": 0.015285749999999997,
-      "oursBrier": 0.04434249999999997
-     },
-     {
-      "month": "2026-10",
-      "h": 3,
-      "resolved": "Google",
-      "hfActual": "Google",
-      "probs": {
-       "Anthropic": 0.019,
-       "Google": 0.9645,
-       "Baidu": 0.0005
-      },
-      "brier": 0.0016214999999999984,
-      "oursBrier": 0.007176000000000003
-     },
-     {
-      "month": "2026-10",
-      "h": 1,
-      "resolved": "Google",
-      "hfActual": "Google",
-      "probs": {
-       "Google": 0.983
-      },
-      "brier": 0.0002890000000000005,
-      "oursBrier": 0
-     }
-    ]
-   }
+   "market": null
   },
   "on": {
    "fit": {
     "k": 0.5,
     "sigmaFloor": 0,
     "newModelScale": 0.25,
-    "trainBrier": 0.21846229629629632,
-    "testBrier": 0.19378895833333332,
-    "testBrierDefault": 0.20664562499999997,
+    "trainBrier": 0.19135922580645165,
+    "testBrier": 0.19330154166666666,
+    "testBrierDefault": 0.20235141666666667,
     "trainMonths": 12,
     "testMonths": 12
    },
@@ -4547,19 +3537,94 @@
      "brier": 0,
      "logLoss": 0,
      "leaderBrier": 0
+    },
+    {
+     "month": "2026-12",
+     "h": 15,
+     "asOf": "2026-12-15",
+     "actual": "OpenAI",
+     "leader": "OpenAI",
+     "probs": {
+      "OpenAI": 0.9,
+      "Google": 0.0275,
+      "SpaceXAI": 0.0155,
+      "Anthropic": 0.011,
+      "Baidu": 0.011,
+      "Alibaba": 0.0095,
+      "Meta": 0.0085,
+      "Z.ai": 0.0085,
+      "Moonshot": 0.0085
+     },
+     "brier": 0.011545499999999992,
+     "logLoss": 0.10536051565782628,
+     "leaderBrier": 0
+    },
+    {
+     "month": "2026-12",
+     "h": 7,
+     "asOf": "2026-12-23",
+     "actual": "OpenAI",
+     "leader": "OpenAI",
+     "probs": {
+      "OpenAI": 0.967,
+      "Google": 0.0115,
+      "SpaceXAI": 0.008,
+      "Anthropic": 0.0035,
+      "Z.ai": 0.003,
+      "Alibaba": 0.003,
+      "Baidu": 0.002,
+      "Meta": 0.0015,
+      "Moonshot": 0.0005
+     },
+     "brier": 0.001322000000000002,
+     "logLoss": 0.033556783528842754,
+     "leaderBrier": 0
+    },
+    {
+     "month": "2026-12",
+     "h": 3,
+     "asOf": "2026-12-24",
+     "actual": "OpenAI",
+     "leader": "OpenAI",
+     "probs": {
+      "OpenAI": 0.9855,
+      "SpaceXAI": 0.0045,
+      "Google": 0.004,
+      "Anthropic": 0.002,
+      "Alibaba": 0.0015,
+      "Meta": 0.001,
+      "Baidu": 0.001,
+      "Moonshot": 0.0005
+     },
+     "brier": 0.00025499999999999877,
+     "logLoss": 0.014606152389362114,
+     "leaderBrier": 0
+    },
+    {
+     "month": "2026-12",
+     "h": 1,
+     "asOf": "2026-12-28",
+     "actual": "OpenAI",
+     "leader": "OpenAI",
+     "probs": {
+      "OpenAI": 1
+     },
+     "brier": 0,
+     "logLoss": 0,
+     "leaderBrier": 0
     }
    ],
-   "n": 75,
-   "brier": 0.20295300000000005,
-   "logLoss": 0.675984451561524,
-   "hitRate": 0.8933333333333333,
-   "leaderBrier": 0.18666666666666668,
+   "n": 79,
+   "brier": 0.19284300632911397,
+   "logLoss": 0.6437007255530423,
+   "hitRate": 0.8987341772151899,
+   "leaderBrier": 0.17721518987341772,
    "calibration": [
     {
      "bin": 0,
-     "n": 382,
-     "meanP": 0.009434554973821981,
-     "freq": 0.013089005235602094
+     "n": 405,
+     "meanP": 0.009262962962962955,
+     "freq": 0.012345679012345678
     },
     {
      "bin": 0.1,
@@ -4593,172 +3658,12 @@
     },
     {
      "bin": 0.9,
-     "n": 61,
-     "meanP": 0.971295081967213,
-     "freq": 0.9180327868852459
+     "n": 65,
+     "meanP": 0.9707923076923076,
+     "freq": 0.9230769230769231
     }
    ],
-   "market": {
-    "n": 12,
-    "brier": 0.018461145833333335,
-    "oursBrierSame": 0.006263583333333333,
-    "proxyAgreement": 0.6666666666666666,
-    "rows": [
-     {
-      "month": "2026-07",
-      "h": 15,
-      "resolved": "Anthropic",
-      "hfActual": "Anthropic",
-      "probs": {
-       "Google": 0.0015,
-       "Anthropic": 0.9735,
-       "OpenAI": 0.0105,
-       "Z.ai": 0.0005,
-       "Baidu": 0.0005
-      },
-      "brier": 0.0008152499999999984,
-      "oursBrier": 0.010340999999999994
-     },
-     {
-      "month": "2026-07",
-      "h": 7,
-      "resolved": "Anthropic",
-      "hfActual": "Anthropic",
-      "probs": {
-       "Anthropic": 0.9695
-      },
-      "brier": 0.0009302499999999982,
-      "oursBrier": 0.002651000000000003
-     },
-     {
-      "month": "2026-07",
-      "h": 3,
-      "resolved": "Anthropic",
-      "hfActual": "Anthropic",
-      "probs": {
-       "Anthropic": 0.9855
-      },
-      "brier": 0.00021024999999999877,
-      "oursBrier": 0.0005164999999999985
-     },
-     {
-      "month": "2026-07",
-      "h": 1,
-      "resolved": "Anthropic",
-      "hfActual": "Anthropic",
-      "probs": {
-       "Anthropic": 0.9875
-      },
-      "brier": 0.0001562499999999989,
-      "oursBrier": 0
-     },
-     {
-      "month": "2026-09",
-      "h": 15,
-      "resolved": "Anthropic",
-      "hfActual": "Google",
-      "probs": {
-       "Anthropic": 0.925,
-       "Meta": 0.021,
-       "Google": 0.0145,
-       "OpenAI": 0.009,
-       "SpaceXAI": 0.001,
-       "Baidu": 0.0005
-      },
-      "brier": 0.006358499999999995,
-      "oursBrier": 0.015127999999999999
-     },
-     {
-      "month": "2026-09",
-      "h": 7,
-      "resolved": "Anthropic",
-      "hfActual": "Google",
-      "probs": {
-       "Anthropic": 0.965,
-       "Google": 0.016,
-       "SpaceXAI": 0.002
-      },
-      "brier": 0.0014850000000000022,
-      "oursBrier": 0.0035644999999999995
-     },
-     {
-      "month": "2026-09",
-      "h": 3,
-      "resolved": "Anthropic",
-      "hfActual": "Google",
-      "probs": {
-       "Anthropic": 0.9755
-      },
-      "brier": 0.0006002499999999984,
-      "oursBrier": 0.0005314999999999984
-     },
-     {
-      "month": "2026-09",
-      "h": 1,
-      "resolved": "Anthropic",
-      "hfActual": "Google",
-      "probs": {
-       "Anthropic": 0.9835
-      },
-      "brier": 0.0002722499999999987,
-      "oursBrier": 0
-     },
-     {
-      "month": "2026-10",
-      "h": 15,
-      "resolved": "Google",
-      "hfActual": "Google",
-      "probs": {
-       "Anthropic": 0.268,
-       "Meta": 0.026,
-       "Google": 0.6755,
-       "OpenAI": 0.045,
-       "SpaceXAI": 0.0005,
-       "Baidu": 0.0005
-      },
-      "brier": 0.17982575000000003,
-      "oursBrier": 0.03258450000000001
-     },
-     {
-      "month": "2026-10",
-      "h": 7,
-      "resolved": "Google",
-      "hfActual": "Google",
-      "probs": {
-       "Anthropic": 0.063,
-       "Meta": 0.038,
-       "Google": 0.855,
-       "OpenAI": 0.0175,
-       "SpaceXAI": 0.0005
-      },
-      "brier": 0.026744500000000008,
-      "oursBrier": 0.008597499999999994
-     },
-     {
-      "month": "2026-10",
-      "h": 3,
-      "resolved": "Google",
-      "hfActual": "Google",
-      "probs": {
-       "Anthropic": 0.0295,
-       "Google": 0.945
-      },
-      "brier": 0.0038952500000000055,
-      "oursBrier": 0.0012485000000000022
-     },
-     {
-      "month": "2026-10",
-      "h": 1,
-      "resolved": "Google",
-      "hfActual": "Google",
-      "probs": {
-       "Google": 0.9845
-      },
-      "brier": 0.0002402499999999987,
-      "oursBrier": 0
-     }
-    ]
-   }
+   "market": null
   }
  }
 }
